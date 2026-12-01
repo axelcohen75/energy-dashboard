@@ -1,47 +1,47 @@
 {
- "generated": "2026-11-27T21:48:58.845408+00:00",
+ "generated": "2026-12-01T03:31:39.724220+00:00",
  "model": "claude-sonnet-4-6",
  "sectors": {
   "oil": {
-   "summary": "Crude sold off sharply today despite an intensifying Middle East conflict backdrop: Brent shed nearly 4% to $90.84/bbl and WTI eased 0.72% to $83.08, though both contracts remain well below their month-ago levels (-21% and -19% respectively), suggesting supply fears have yet to fully override a bearish macro overhang. Headlines are contradictory on Iraq \u2014 SOMO reportedly delayed 20-30 million barrels of loadings while the oil minister simultaneously announced exports at 3.6 mbpd, the apparent push for a higher OPEC quota adding to supply-side noise. The sharpest geopolitical signal came from a reported mine explosion hitting a tanker in the Strait of Hormuz, Iran's declared oil blockade, Houthi strikes on four Saudi cities, and a drone attack on a UAE nuclear facility. Partially offsetting: the US reportedly eased Russia oil sanctions temporarily to cap prices, and Persian Gulf exports were described as near pre-war levels. Options markets are pricing a 77% probability of an OPEC output cut at the May 2027 meeting.",
+   "summary": "Crude markets are under severe pressure heading into December. Brent cratered 7.11% on the day to $88.65, extending a brutal month that saw it shed nearly 23%, while WTI held flat at $83.07 though is off 18.5% over the month. The divergence likely reflects Brent's greater sensitivity to geopolitical risk premiums unwinding: Trump's decision to hold off on a scheduled strike against Iran deflated the war premium, while a temporary US easing of Russian oil sanctions added supply-side relief despite European pushback and simultaneous EU sanctions on Russian refineries. Iraq's threat to freeze or exit OPEC after a dispute with Saudi Arabia over production quotas introduces cartel cohesion risk; CME options now price a 77% probability of a production cut at the next OPEC meeting in May. A tanker explosion in the Strait of Hormuz is a live tail risk for marine war underwriters.",
    "drivers": [
-    "Iran's Strait of Hormuz blockade and tanker mine explosion sustain a risk premium, but actual export disruption remains contained near pre-war levels per recent reports",
-    "Iraq sending mixed signals: multi-week cargo delays clash with oil minister's claim of 3.6 mbpd exports and push for a higher OPEC production cap",
-    "US temporary easing of Russia oil sanctions and Trump pressure on Ukraine to halt refinery strikes are both bearish supply impulses, capping the geopolitical upside"
+    "Trump holds off Iran strike, unwinds geopolitical risk premium; Brent drops 7% on the day",
+    "Iraq threatens OPEC exit after Saudi quota dispute, raising cartel cohesion concerns",
+    "US temporarily eases Russia oil sanctions, adding supply; Europe retaliates with refinery sanctions, deepening transatlantic rift"
    ],
    "headlineCount": 12,
    "sources": [
-    "Anadolu Ajans\u0131",
-    "DD News",
-    "Deccan Herald",
+    "Beinsure",
+    "EnergyNow",
     "EnergyNow.com",
-    "Iran International",
-    "Outlook India"
+    "Industrial Info Resources",
+    "UNITED24 Media"
    ]
   },
   "gas": {
-   "summary": "Henry Hub surged 6.79% on the day to $3.491/MMBtu, extending a near-7% weekly gain and a near-24% monthly rally \u2014 a stark divergence from TTF, which fell 2.81% to \u20ac84.85/MWh on the day, though the European benchmark is still roughly flat on the week. The US price spike likely reflects tightening domestic balances heading into winter, while TTF softened, possibly on the headline that China reports ample thermal coal, gas, and backup power reserves to cover winter demand peaks \u2014 reducing one pillar of LNG competition. A controversial US diplomatic proposal to resume Russian gas flows to Europe via Ukraine remains a potential structural bearish catalyst for TTF if it gains traction. News flow for this sector is relatively thin today; the Henry Hub move is the dominant story.",
+   "summary": "Henry Hub softened 2.32% on the day to $3.41/MMBtu, though it remains 15.5% higher month-on-month, suggesting seasonal demand has underpinned the recent rally. TTF edged up 2.55% to \u20ac85.315/MWh today but is still down 13.5% over the month. The key bearish headline for gas bulls is the El Ni\u00f1o forecast: warmer-than-normal temperatures across parts of the Northern Hemisphere as meteorological winter begins today threatens to suppress heating demand. European supply politics remain noisy \u2014 Germany's AfD is pushing for Nord Stream restoration and resumed Russian gas imports, echoed by a former Moldovan president calling for a resumption of flows via Ukraine \u2014 but neither represents near-term policy reality. Data flow for this sector today is relatively thin.",
    "drivers": [
-    "Henry Hub +6.79% on the day, posting a near-24% monthly rally \u2014 domestic winter tightness is the primary driver with limited bearish offsets",
-    "TTF declines 2.81% intraday; China's confirmation of ample winter energy reserves reduces marginal LNG demand pressure on the European market",
-    "US envoys floating a plan to restore Russian gas flows to Europe via Ukraine \u2014 if progressed, a structural bearish threat for TTF"
+    "El Ni\u00f1o forecast for warmer Northern Hemisphere winter is a material bearish demand risk for Henry Hub",
+    "TTF bounces 2.55% intraday but remains pressured on the month amid milder weather outlook and supply uncertainty",
+    "European political fringe (AfD, Moldovan ex-president) advocating Russian gas resumption, though no policy change evident"
    ],
-   "headlineCount": 2,
+   "headlineCount": 6,
    "sources": [
-    "Vocal"
+    "Laodong.vn",
+    "Mezha.net",
+    "UNITED24 Media"
    ]
   },
   "power": {
-   "summary": "The power and carbon picture is thin on dedicated headlines today. EU carbon (EUA) edged up just 0.14% to $80.625/EUA, consolidating after a 4.11% weekly gain even as the monthly trend remains negative (-5.11%). TTF, the key marginal cost input for European power, fell 2.81% on the day, which should ease near-term generation costs but may also reduce the incentive to switch away from gas. A drone attack on a UAE nuclear power plant (reported yesterday) adds a tail-risk dimension to regional power security. The US-Saudi civilian nuclear deal, if confirmed, is a longer-term structural signal for Gulf power diversification. China's state media confirmed sufficient thermal coal, gas, and power reserves for the winter, limiting any demand-driven upside in global energy commodities.",
+   "summary": "EU Carbon (EUA) was largely unchanged on the day at $80.625, with the more notable move being a 4.1% weekly gain, even as it remains 5.1% lower on the month. TTF's 2.55% daily rise is directionally supportive for carbon as gas-to-power switching economics tighten. On the structural side, UK National Grid announced a $15.7bn (\u00a312bn) investment in electricity distribution through 2033, signaling continued grid build-out demand. A separate report notes Big Oil majors are pivoting to become electricity suppliers to Big Tech data centres, an emerging demand theme. Russian strikes on Ukrainian power infrastructure add a humanitarian and energy-security dimension but have limited direct price impact on EUA or TTF today. News flow for this sector is light beyond these items.",
    "drivers": [
-    "EUA holds $80.625/EUA with a modest daily gain; weekly +4.1% gain suggests underlying carbon support even as monthly trend is negative",
-    "Drone attack on UAE nuclear plant introduces power-infrastructure risk to the broader Middle East conflict narrative",
-    "TTF -2.81% on the day softens European power generation costs at the margin, while China's winter adequacy declaration removes a key upside demand catalyst"
+    "EUA posts a 4.1% weekly gain despite flat day; higher TTF provides directional support via gas-to-power switching",
+    "UK National Grid commits $15.7bn to distribution infrastructure through 2033, reinforcing long-term grid investment theme",
+    "Big Oil pivot to supplying electricity to Big Tech data centres emerging as a structural demand driver for power markets"
    ],
-   "headlineCount": 3,
+   "headlineCount": 4,
    "sources": [
-    "Deccan Herald",
-    "EnergyNow.com"
+    "finchannel"
    ]
   }
  }
