@@ -1,48 +1,49 @@
 {
- "generated": "2026-12-02T11:35:11.208019+00:00",
+ "generated": "2026-12-03T15:35:11.821257+00:00",
  "model": "claude-sonnet-4-6",
  "sectors": {
   "oil": {
-   "summary": "Crude pushed firmly higher on Wednesday, with WTI settling near $87.54/bbl (+1.31%) and Brent at $96.09/bbl (+1.37%), extending a weekly gain of roughly 5-7% across the complex. The dominant driver remains Iranian escalation in the Strait of Hormuz: tankers are reportedly hitting Iranian-laid mines daily, and Tehran has explicitly threatened attacks on Gulf export terminals and pipelines if U.S. pressure on Iranian oil continues. OPEC+ has delayed a production decision, citing uncertainty from both the Iran conflict and the Ukraine war. On the supply side, the API reported a 1.191 million barrel draw in U.S. crude inventories. Russian oil flows face additional disruption as a major Turkish buyer has exited the market. CME options markets price a 77% probability of an OPEC cut at the next meeting in May 2027, reflecting the deeply uncertain supply backdrop. Record diesel prices are simultaneously squeezing U.S. shale E&P margins, complicating any domestic supply response.",
+   "summary": "Crude sold off hard on Thursday, with Brent losing 5.10% to $90.46/bbl and WTI dropping 2.55% to $84.73/bbl, as a fourth consecutive weekly build in U.S. crude inventories overwhelmed lingering geopolitical risk premiums. Rystad Energy's warning of a 5 million b/d surplus and ongoing OPEC deliberations over production policy added further bearish pressure, while CME options now price a 77% probability of a production decrease at the May 2027 meeting. Partial offsets came from Iranian tanker interdictions in the Strait of Hormuz and Ukraine's large-scale drone strike on a St. Petersburg oil terminal, though neither was sufficient to reverse the selloff. On the geopolitical fringe, New Jersey authorities blocked Russian diesel tankers amid Trump's contested deal with Moscow, adding noise to an already complex flow picture. Heating oil's 19% monthly decline underscores how broadly the complex has repriced lower.",
    "drivers": [
-    "Iranian Strait of Hormuz mine campaign and explicit threats to Gulf export infrastructure sustaining a geopolitical risk premium",
-    "OPEC+ production decision delayed; CME options imply 77% probability of a future cut, with no member currently expected to increase output",
-    "API crude draw of 1.191 mb combined with Russian supply disruption (Turkey buyer exit, Ukraine drone strike on St. Petersburg oil terminal) tightening the balance"
+    "Fourth consecutive U.S. crude inventory build overwhelms geopolitical risk premium, sending WTI down 2.55% and Brent down 5.10% on the day.",
+    "Rystad Energy flags potential 5 million b/d surplus; OPEC options market now assigns 77% odds to a production cut at the May 2027 meeting.",
+    "Competing supply disruption signals \u2014 Iranian Strait of Hormuz attacks and Ukrainian drone strikes on Russian oil infrastructure \u2014 provide only limited price support."
    ],
    "headlineCount": 12,
    "sources": [
-    "Beinsure",
-    "EnergyNow",
+    "ABC News - Breaking News, Latest News and Videos",
+    "CBS News",
+    "Crude Oil Prices Today | OilPrice.com",
     "EnergyNow.com",
-    "IOL",
-    "The Sunday Guardian",
     "UNITED24 Media"
    ]
   },
   "gas": {
-   "summary": "Henry Hub continued its strong monthly rally, adding another 1.23% on the day to $3.528/MMBtu and now up 23.5% over the past month, as the Iran-driven supply shock reverberates through global LNG markets. Disrupted Hormuz term supplies have kept spot LNG prices elevated, a dynamic reinforced by today's headline that the EU's Russian Yamal LNG import bill has reached $11.2 billion ahead of an impending ban, highlighting European buyers' continued dependence even as a phaseout looms. Argentina's YPF formally sanctioned a $51 billion LNG export project targeting Asian demand, signalling long-run supply growth but no near-term relief. TTF fell 1.05% to \u20ac82.86/MWh on the day, though it remains sharply lower over the month (-12.65%), suggesting some European demand softness or storage adequacy offsetting war-risk headlines. A multi-year LNG supply glut is flagged as a future outcome, but market consensus places that relief several years out.",
+   "summary": "European and U.S. gas markets diverged sharply on Thursday. TTF plunged 5.49% to \u20ac82.72/MWh as rising LNG spot flows into Europe \u2014 attracted by the region's sustained price premium over Asia \u2014 weighed on the benchmark, extending a 5.25% weekly and 9.70% monthly decline. In contrast, Henry Hub held essentially flat at $3.549/MMBtu, consolidating a remarkable 22.63% monthly rally. Headline flow was dominated by the EU's forward-buying posture: the bloc absorbed 44% of Russian LNG exports over the first eleven months of 2026 ahead of an upcoming landmark ban, even as EU sanctions and ongoing Ukrainian strikes are reported to threaten Russia's LNG export infrastructure. Germany's AfD continues to advocate for Nord Stream restoration, though this remains a political outlier position with no near-term market impact.",
    "drivers": [
-    "Strait of Hormuz disruptions to LNG term supplies keeping global spot markets tight and supporting Henry Hub's 23% monthly surge",
-    "EU Russian LNG import bill hits $11.2 billion ahead of ban, underscoring European supply vulnerability and transition risk",
-    "Argentina's YPF sanctions $51 billion LNG export project for Asian markets, adding long-dated supply but providing no near-term price relief"
+    "Increased LNG spot flows to Europe, drawn by the region's price premium over Asia, push TTF down 5.49% on the day.",
+    "EU absorbed 44% of Russian LNG exports in the first 11 months of 2026 ahead of a pending ban; EU sanctions and Ukrainian strikes now threaten that supply corridor.",
+    "Henry Hub virtually unchanged on the day, holding gains from a +22.63% monthly rally; U.S. domestic dynamics remain decoupled from European weakness."
    ],
-   "headlineCount": 7,
+   "headlineCount": 8,
    "sources": [
-    "EnergyNow",
+    "Crude Oil Prices Today | OilPrice.com",
+    "Mezha.net",
+    "The Eastern Herald",
     "UNITED24 Media"
    ]
   },
   "power": {
-   "summary": "EU carbon (EUA) edged up 0.78% to $79.81/EUA, posting a modest weekly gain of roughly 2% despite a steep one-month decline of 6.83%. TTF's 1.05% daily pullback to \u20ac82.86/MWh provides some marginal relief to gas-fired power generators, though the broader geopolitical environment remains threatening to power infrastructure. A drone attack on a UAE nuclear power plant was cited in connection with oil's two-week high, adding a new dimension to critical energy infrastructure risk. Russian strikes on Ukrainian power sites continue as winter pressure mounts, while Ukraine simultaneously launched over 1,000 drones targeting Russian assets including an oil terminal in St. Petersburg. Big Tech's fusion energy ambitions received a cautionary note from a Swiss plasma modelling study, even as AI-driven electricity demand continues to accelerate globally. Headline flow for this sector is geopolitically heavy but thin on direct EUA price catalysts.",
+   "summary": "EU carbon EUAs bucked the broader energy selloff, edging up 1.28% to $81.44/EUA \u2014 the second consecutive day of modest gains and a +1.16% weekly move, though the contract remains down 5.25% on the month. The standout headline was French President Macron's imminent announcement of eight new EPR nuclear reactors, a significant long-term signal for the EU power mix and potentially carbon-bearish over a multi-year horizon as low-carbon baseload expands. In the near term, Russian strikes on Ukrainian power infrastructure continue to strain winter supply reliability in Eastern Europe. TTF's sharp 5.49% daily decline reduces fuel-switching pressure on the carbon market, which may partly explain EUAs' ability to hold marginal gains today despite softer energy prices broadly. Power sector headline flow is otherwise thin.",
    "drivers": [
-    "Drone attack on UAE nuclear power plant and ongoing Russian strikes on Ukrainian grid infrastructure elevating critical energy asset risk",
-    "TTF softness on the day provides marginal cost relief to gas-fired power, though the monthly TTF decline (-12.65%) has yet to materially lift EUA demand",
-    "AI-driven electricity demand boom driving long-term power infrastructure buildout; fusion energy timelines remain uncertain per new Swiss modelling findings"
+    "France's planned announcement of eight new EPR nuclear reactors signals a major long-term expansion of low-carbon baseload capacity in the EU.",
+    "EUAs eke out a 1.28% gain as softer TTF reduces fuel-switching incentives, limiting short-term carbon demand pressure to the downside.",
+    "Russian strikes on Ukrainian power infrastructure continue to elevate winter energy security concerns in Eastern Europe."
    ],
-   "headlineCount": 6,
+   "headlineCount": 5,
    "sources": [
     "ABC News - Breaking News, Latest News and Videos",
-    "EnergyNow.com",
+    "EU Today",
     "finchannel"
    ]
   }
