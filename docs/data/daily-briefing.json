@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-04T08:52:35.645569+00:00",
+ "generated": "2026-12-04T21:20:46.903811+00:00",
  "model": "claude-sonnet-4-6",
  "sectors": {
   "oil": {
-   "summary": "WTI slid 1.40% to $83.18/bbl and Brent dropped 1.56% to $91.51 on Friday, extending the monthly losing streak (-5.6% and -3.3% respectively) despite a genuinely alarming geopolitical backdrop. Two tankers caught fire after hitting mines in the Strait of Hormuz, Ukrainian drones struck an oil terminal in St. Petersburg, and Iran remains under a tightening U.S. blockade \u2014 yet Iranian barrels are still reportedly trickling through, capping the geopolitical risk premium. Macro supply concerns continue to dominate: options-implied OPEC watch puts a 77% probability on a production decrease at the May meeting, suggesting the market is pricing in softening demand rather than shortage. Trump's moves to ease Russian oil sanctions while simultaneously threatening Iran harder add further uncertainty to the supply outlook. Heating oil's sharp monthly decline (-15.6%) underscores demand-side pressure.",
+   "summary": "Crude sold off sharply on Friday despite an intensifying Hormuz crisis, with WTI settling at $83.10/bbl (-1.48%) and Brent at $91.54/bbl (-1.51%). Heating oil bore the brunt, cratering 3.59% on the day and nearly 18% over the past month. The IRGC claimed three tankers struck naval mines in the Strait of Hormuz overnight, compounding earlier tanker attack reports, while Iran-backed Houthis expanded strikes to four Saudi cities. Yet record U.S. production appears to be capping the geopolitical risk premium. Trump ruled out an Iran deal and threatened to hit Tehran 'very hard,' while simultaneously easing Russian oil sanctions following a Putin call. CME options-implied probabilities now put an OPEC cut at 77.26% ahead of the May 2027 meeting, underscoring market concern about demand.",
    "drivers": [
-    "Hormuz tanker mine incidents and Ukraine drone strikes on Russian energy infrastructure unable to sustain a risk bid \u2014 prices fell regardless",
-    "Iranian oil reportedly still flowing despite U.S. blockade, limiting supply disruption fears",
-    "CME options market pricing 77% probability of an OPEC production cut at the May 2026 meeting, reflecting weak demand expectations"
+    "IRGC claims three tankers hit naval mines in Strait of Hormuz; Houthis strike four Saudi cities, escalating supply-route risk",
+    "Record U.S. production absorbing geopolitical premium and weighing on prices across the complex",
+    "Trump rules out Iran deal, eases Russian oil sanctions; OPEC cut probability at 77% per CME options pricing"
    ],
    "headlineCount": 12,
    "sources": [
-    "ABC News - Breaking News, Latest News and Videos",
     "Beinsure",
+    "Benzinga",
     "Crude Oil Prices Today | OilPrice.com",
     "DD News",
-    "EnergyNow.com",
-    "The National"
+    "EU Today",
+    "EnergyNow.com"
    ]
   },
   "gas": {
-   "summary": "Henry Hub edged up 0.14% to $3.664/MMBtu on Friday, extending a sharp monthly rally of nearly 24%, likely reflecting winter demand and Hormuz-related LNG supply anxiety. TTF, by contrast, fell 5.22% to \u20ac77.2/MWh on the day and is down 7.2% on the week and 12.4% over the month, diverging meaningfully from the U.S. benchmark. EU sanctions and ongoing Ukrainian strikes are reported to be putting Russian LNG trade at risk, yet European prices are declining \u2014 possibly on improving storage or mild weather signals not captured in today's headlines. A reported U.S.-Russia energy deal framework involving Nord Stream assets is being investigated as a potential peace-process condition, which could structurally reshape European gas supply if it advances. U.S. pump gasoline prices have fallen sharply from September peaks, consistent with the broader crude sell-off.",
+   "summary": "Henry Hub pulled back 2.81% on the day to $3.556/MMBtu, though it remains up 20.18% over the past month, reflecting a strong seasonal and geopolitical bid that is now partially unwinding. TTF slipped a more modest 0.70% to \u20ac80.88/MWh, though the European benchmark is down 2.78% on the week and over 8% on the month. Key European supply-side risks persist: EU sanctions and Ukrainian drone strikes are threatening Russia's LNG trade, while Yamal LNG reportedly hiked Arctic shipments to Asia by one-third ahead of an EU ban. The U.S. Baker Hughes rig count was flat for a second consecutive week, signalling no near-term domestic supply response. Nord Stream ownership is reportedly a condition being floated in U.S.-Russia peace talks.",
    "drivers": [
-    "Henry Hub up ~24% month-on-month, supported by winter demand and U.S.-Iran Hormuz tensions affecting LNG trade routes",
-    "TTF down sharply on the day and week, decoupling from Henry Hub despite reported risks to Russian LNG trade from EU sanctions and Ukrainian strikes",
-    "Reports of a possible U.S. takeover of Nord Stream assets as a Ukraine peace condition introduce structural uncertainty for European gas supply"
+    "Henry Hub up 20% on the month but pulling back today as near-term demand catalysts fade; U.S. rig count unchanged for second straight week",
+    "EU sanctions and Ukrainian strikes threatening Russian LNG trade; Yamal LNG accelerating Arctic shipments to Asia ahead of EU ban",
+    "Nord Stream ownership floated as possible condition in U.S.-Russia peace negotiations, adding structural uncertainty to European gas supply"
    ],
-   "headlineCount": 5,
+   "headlineCount": 6,
    "sources": [
     "Aktualita.co",
     "Crude Oil Prices Today | OilPrice.com",
@@ -34,16 +34,17 @@
    ]
   },
   "power": {
-   "summary": "EU carbon EUAs held steady, adding 0.67% to $80.95/EUA \u2014 a modest positive session that partially offsets a 5.8% monthly decline. The TTF gas collapse (-5.2% today) is a double-edged signal for the power sector: lower fuel costs for gas-fired generation, but potential downward pressure on clean spark spreads. BP's establishment of a $6.1 billion Deepwater Horizon trust \u2014 reportedly funded in part by an Iran-war oil windfall \u2014 signals that major oil companies are using elevated crisis revenues to close legacy liabilities rather than reinvest in power. A headline piece argues renewables structurally lower electricity prices but that the saving is obscured in utility bills, an ongoing policy debate. AI data-centre water and power demand is flagged as an emerging constraint on grid expansion and community permitting. Data flow for this sector today is relatively thin.",
+   "summary": "EU Carbon EUAs dipped 1.19% to $80.455/EUA, extending a 5.33% monthly decline as softer energy prices reduce compliance pressure. TTF's modest 0.70% daily decline provided little directional impulse. On the structural side, Germany reported renewables reached a record 65.4% share of power generation in Q3 2026, with output up 12.2% year-on-year. The UK approved 16 battery and pumped hydro storage projects under a long-duration electricity storage scheme, and separately, its regulator is in discussions with NESO to revamp wind power trading rules to cut grid balancing costs. A drone attack on a UAE nuclear power plant earlier in the week had briefly lifted oil prices but provided limited sustained pass-through to carbon. Western allies convened in Paris to discuss sanctions targeting tankers supplying fuel to Russia.",
    "drivers": [
-    "EU EUAs stable near $80.95, holding up better than crude and TTF on a monthly basis, though still down ~5.8% over 30 days",
-    "Sharp TTF decline compresses gas generation costs but may weigh on carbon demand if fuel-switching incentives diminish",
-    "AI infrastructure power and water demand emerging as a grid-capacity and community-approval constraint, per today's coverage"
+    "Germany's renewables hit record 65.4% generation share in Q3 2026, structurally weighing on carbon demand",
+    "UK approves 16 long-duration storage projects and mulls wind trading rule changes to reduce balancing costs",
+    "EUA prices down 5.3% on the month as softer energy complex and mild carbon compliance pressure limit upside"
    ],
-   "headlineCount": 7,
+   "headlineCount": 9,
    "sources": [
-    "ABC News - Breaking News, Latest News and Videos",
-    "EU Today"
+    "DD News",
+    "EU Today",
+    "EnergyNow.com"
    ]
   }
  }
