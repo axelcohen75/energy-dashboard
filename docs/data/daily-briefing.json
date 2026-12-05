@@ -1,32 +1,32 @@
 {
- "generated": "2026-12-04T21:20:46.903811+00:00",
+ "generated": "2026-12-05T03:00:43.684421+00:00",
  "model": "claude-sonnet-4-6",
  "sectors": {
   "oil": {
-   "summary": "Crude sold off sharply on Friday despite an intensifying Hormuz crisis, with WTI settling at $83.10/bbl (-1.48%) and Brent at $91.54/bbl (-1.51%). Heating oil bore the brunt, cratering 3.59% on the day and nearly 18% over the past month. The IRGC claimed three tankers struck naval mines in the Strait of Hormuz overnight, compounding earlier tanker attack reports, while Iran-backed Houthis expanded strikes to four Saudi cities. Yet record U.S. production appears to be capping the geopolitical risk premium. Trump ruled out an Iran deal and threatened to hit Tehran 'very hard,' while simultaneously easing Russian oil sanctions following a Putin call. CME options-implied probabilities now put an OPEC cut at 77.26% ahead of the May 2027 meeting, underscoring market concern about demand.",
+   "summary": "Crude sold off sharply today despite an escalating Hormuz crisis, with WTI settling at $83.07 (-1.53%) and Brent at $91.44 (-1.61%). Heating oil bore the brunt of the selling, down 3.74% on the day and nearly 18% over the past month. The IRGC's claim that three additional tankers struck naval mines overnight \u2014 following two earlier incidents this week \u2014 kept geopolitical risk elevated, but the Washington administration's temporary easing of Russia sanctions appears to have softened the supply-shock premium. Record U.S. production provided an additional bearish offset. Trump simultaneously ruled out an Iran deal and threatened to hit Tehran 'very hard,' while Ukraine struck a St. Petersburg oil terminal with drones. CME options now price a 77% probability of an OPEC cut at the May 2027 meeting, underscoring persistent demand-side skepticism.",
    "drivers": [
-    "IRGC claims three tankers hit naval mines in Strait of Hormuz; Houthis strike four Saudi cities, escalating supply-route risk",
-    "Record U.S. production absorbing geopolitical premium and weighing on prices across the complex",
-    "Trump rules out Iran deal, eases Russian oil sanctions; OPEC cut probability at 77% per CME options pricing"
+    "Hormuz mine attacks on five tankers this week offset by U.S. easing of Russia oil sanctions, capping geopolitical upside",
+    "Record U.S. crude production continuing to weigh on the complex, particularly refined products (heating oil -17.82% 1m)",
+    "OPEC cut probability at 77% per CME options, reflecting weak demand outlook heading into 2027"
    ],
    "headlineCount": 12,
    "sources": [
+    "ABC News - Breaking News, Latest News and Videos",
     "Beinsure",
     "Benzinga",
     "Crude Oil Prices Today | OilPrice.com",
     "DD News",
-    "EU Today",
-    "EnergyNow.com"
+    "EU Today"
    ]
   },
   "gas": {
-   "summary": "Henry Hub pulled back 2.81% on the day to $3.556/MMBtu, though it remains up 20.18% over the past month, reflecting a strong seasonal and geopolitical bid that is now partially unwinding. TTF slipped a more modest 0.70% to \u20ac80.88/MWh, though the European benchmark is down 2.78% on the week and over 8% on the month. Key European supply-side risks persist: EU sanctions and Ukrainian drone strikes are threatening Russia's LNG trade, while Yamal LNG reportedly hiked Arctic shipments to Asia by one-third ahead of an EU ban. The U.S. Baker Hughes rig count was flat for a second consecutive week, signalling no near-term domestic supply response. Nord Stream ownership is reportedly a condition being floated in U.S.-Russia peace talks.",
+   "summary": "Henry Hub pulled back 2.90% today to $3.553/MMBtu, though the contract remains up over 20% on the month \u2014 the standout performer across energy. TTF slipped 0.70% to \u20ac80.88/MWh and is down 2.78% on the week and 8.18% on the month, diverging meaningfully from U.S. prices. EU sanctions and Ukrainian drone strikes are reported to be putting Russian LNG trade at risk, a bearish supply-side wildcard for TTF if alternative flows materialise but a potential floor if disruptions deepen. A separate report flagged speculation around a possible U.S.-Russian energy deal involving Nord Stream, though details remain thin. The Baker Hughes U.S. rig count was flat for a second consecutive week, suggesting near-term domestic supply responsiveness is limited.",
    "drivers": [
-    "Henry Hub up 20% on the month but pulling back today as near-term demand catalysts fade; U.S. rig count unchanged for second straight week",
-    "EU sanctions and Ukrainian strikes threatening Russian LNG trade; Yamal LNG accelerating Arctic shipments to Asia ahead of EU ban",
-    "Nord Stream ownership floated as possible condition in U.S.-Russia peace negotiations, adding structural uncertainty to European gas supply"
+    "Henry Hub +20% month-on-month but retreating today; U.S. rig count stagnant for two straight weeks, limiting supply response",
+    "EU sanctions and Ukrainian strikes threatening Russian LNG export infrastructure, creating upside risk for TTF",
+    "Nord Stream deal speculation and Hormuz tensions injecting geopolitical uncertainty into gas market directionality"
    ],
-   "headlineCount": 6,
+   "headlineCount": 5,
    "sources": [
     "Aktualita.co",
     "Crude Oil Prices Today | OilPrice.com",
@@ -34,17 +34,17 @@
    ]
   },
   "power": {
-   "summary": "EU Carbon EUAs dipped 1.19% to $80.455/EUA, extending a 5.33% monthly decline as softer energy prices reduce compliance pressure. TTF's modest 0.70% daily decline provided little directional impulse. On the structural side, Germany reported renewables reached a record 65.4% share of power generation in Q3 2026, with output up 12.2% year-on-year. The UK approved 16 battery and pumped hydro storage projects under a long-duration electricity storage scheme, and separately, its regulator is in discussions with NESO to revamp wind power trading rules to cut grid balancing costs. A drone attack on a UAE nuclear power plant earlier in the week had briefly lifted oil prices but provided limited sustained pass-through to carbon. Western allies convened in Paris to discuss sanctions targeting tankers supplying fuel to Russia.",
+   "summary": "EU carbon EUAs edged higher to $81.43 (+1.26%) and are up 1.14% on the week, holding firm even as TTF softened, suggesting carbon pricing is decoupling slightly from near-term gas dynamics. On the structural side, Germany reported renewables hit a record 65.4% share of power generation in Q3 2026, with output up 12.2% year-on-year. The UK approved 16 battery and pumped hydro storage projects under a long-duration electricity storage scheme, while regulators are also in talks with NESO to reform wind power trading rules to cut grid balancing costs. The UK separately sanctioned Russia's Transneft as part of nearly 300 new designations, and Western allies meeting in Paris discussed sanctions targeting tankers supplying fuel to Russia.",
    "drivers": [
-    "Germany's renewables hit record 65.4% generation share in Q3 2026, structurally weighing on carbon demand",
-    "UK approves 16 long-duration storage projects and mulls wind trading rule changes to reduce balancing costs",
-    "EUA prices down 5.3% on the month as softer energy complex and mild carbon compliance pressure limit upside"
+    "EU EUAs gaining modestly despite softer TTF, with carbon market showing resilience on tightening supply expectations",
+    "Germany's renewables at record 65.4% generation share in Q3 2026; UK approves 16 long-duration storage projects signalling accelerating grid investment",
+    "UK sanctions on Transneft and Paris summit discussions on shadow fleet fuel supply targeting add pressure on Russian energy infrastructure"
    ],
-   "headlineCount": 9,
+   "headlineCount": 8,
    "sources": [
+    "ABC News - Breaking News, Latest News and Videos",
     "DD News",
-    "EU Today",
-    "EnergyNow.com"
+    "EU Today"
    ]
   }
  }
