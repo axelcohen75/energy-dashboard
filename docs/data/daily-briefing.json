@@ -1,50 +1,49 @@
 {
- "generated": "2026-12-05T03:00:43.684421+00:00",
+ "generated": "2026-12-08T02:46:49.539520+00:00",
  "model": "claude-sonnet-4-6",
  "sectors": {
   "oil": {
-   "summary": "Crude sold off sharply today despite an escalating Hormuz crisis, with WTI settling at $83.07 (-1.53%) and Brent at $91.44 (-1.61%). Heating oil bore the brunt of the selling, down 3.74% on the day and nearly 18% over the past month. The IRGC's claim that three additional tankers struck naval mines overnight \u2014 following two earlier incidents this week \u2014 kept geopolitical risk elevated, but the Washington administration's temporary easing of Russia sanctions appears to have softened the supply-shock premium. Record U.S. production provided an additional bearish offset. Trump simultaneously ruled out an Iran deal and threatened to hit Tehran 'very hard,' while Ukraine struck a St. Petersburg oil terminal with drones. CME options now price a 77% probability of an OPEC cut at the May 2027 meeting, underscoring persistent demand-side skepticism.",
+   "summary": "Crude sold off sharply on Tuesday despite an extraordinarily volatile geopolitical backdrop. WTI fell 2.44% to $81.12/bbl and Brent shed 2.31% to $89.51/bbl, extending a punishing month that has taken WTI down more than 10% and heating oil a remarkable 23%. The Strait of Hormuz crisis dominated headlines, with Iran claiming up to five tankers exploded attempting the crossing and multiple reports of mine strikes. However, Iran simultaneously signaled willingness to reopen the strait within two days if the US meets seven stated conditions, dampening the geopolitical premium. On the Russian front, Ukraine's mass drone campaign\u2014including a strike on a St. Petersburg oil terminal\u2014has triggered fuel shortages domestically, with Tatneft capping retail sales. Options markets at the CME now price a 77% probability of an OPEC production decrease at the May 2027 meeting, underscoring demand anxiety.",
    "drivers": [
-    "Hormuz mine attacks on five tankers this week offset by U.S. easing of Russia oil sanctions, capping geopolitical upside",
-    "Record U.S. crude production continuing to weigh on the complex, particularly refined products (heating oil -17.82% 1m)",
-    "OPEC cut probability at 77% per CME options, reflecting weak demand outlook heading into 2027"
+    "Hormuz de-escalation signal: Iran's conditional offer to reopen the strait within 48 hours undercut the supply-disruption premium despite ongoing tanker incidents",
+    "Russian supply disruption: Ukrainian drone strikes on refineries and an oil terminal in St. Petersburg are spreading domestic fuel shortages, with Tatneft capping sales",
+    "Bearish medium-term demand outlook: Month-long losses of 10%+ in WTI and 23% in heating oil reflect persistent demand concerns, reinforced by CME options implying a 77% chance of an OPEC cut at the next meeting"
    ],
    "headlineCount": 12,
    "sources": [
     "ABC News - Breaking News, Latest News and Videos",
-    "Beinsure",
-    "Benzinga",
-    "Crude Oil Prices Today | OilPrice.com",
-    "DD News",
-    "EU Today"
+    "Anadolu Ajans\u0131",
+    "Britannica",
+    "EnergyNow.com",
+    "Greater Kashmir",
+    "The Guardian"
    ]
   },
   "gas": {
-   "summary": "Henry Hub pulled back 2.90% today to $3.553/MMBtu, though the contract remains up over 20% on the month \u2014 the standout performer across energy. TTF slipped 0.70% to \u20ac80.88/MWh and is down 2.78% on the week and 8.18% on the month, diverging meaningfully from U.S. prices. EU sanctions and Ukrainian drone strikes are reported to be putting Russian LNG trade at risk, a bearish supply-side wildcard for TTF if alternative flows materialise but a potential floor if disruptions deepen. A separate report flagged speculation around a possible U.S.-Russian energy deal involving Nord Stream, though details remain thin. The Baker Hughes U.S. rig count was flat for a second consecutive week, suggesting near-term domestic supply responsiveness is limited.",
+   "summary": "Natural gas markets diverged sharply today. Henry Hub slipped 2.26% on the day to $3.503/MMBtu, though the prompt contract remains up nearly 19% on the month, suggesting recent strength is consolidating. European TTF fell a steeper 5.78% to \u20ac75.565/MWh, extending a brutal week and month that have erased nearly 17% of value over 30 days. The key structural story today is Qatar: a fresh report indicates the country will not restore full LNG production or complete its North Field expansion until 2029, a material supply constraint for global buyers. A separate deal for QatarEnergy to supply India's Gujarat Energy Limited with 0.4 mtpa of LNG adds to Qatar's long-term contracting activity even amid its capacity constraints. The XRG-MidOcean potential joint bid for Santos adds an M&A dimension to LNG supply-side consolidation.",
    "drivers": [
-    "Henry Hub +20% month-on-month but retreating today; U.S. rig count stagnant for two straight weeks, limiting supply response",
-    "EU sanctions and Ukrainian strikes threatening Russian LNG export infrastructure, creating upside risk for TTF",
-    "Nord Stream deal speculation and Hormuz tensions injecting geopolitical uncertainty into gas market directionality"
+    "Qatar LNG supply squeeze extended to 2029: North Field restoration delayed, tightening long-dated LNG supply and supporting contracting activity despite near-term TTF weakness",
+    "TTF selloff accelerating: European gas shed nearly 6% today and over 12% on the week, suggesting demand softness or improved near-term supply is overwhelming geopolitical risk",
+    "LNG M&A activity: Abu Dhabi's XRG and Aramco-backed MidOcean are in early talks for a joint bid for Santos, signaling continued consolidation among major LNG producers"
    ],
-   "headlineCount": 5,
-   "sources": [
-    "Aktualita.co",
-    "Crude Oil Prices Today | OilPrice.com",
-    "Dan"
-   ]
+   "headlineCount": 4,
+   "sources": []
   },
   "power": {
-   "summary": "EU carbon EUAs edged higher to $81.43 (+1.26%) and are up 1.14% on the week, holding firm even as TTF softened, suggesting carbon pricing is decoupling slightly from near-term gas dynamics. On the structural side, Germany reported renewables hit a record 65.4% share of power generation in Q3 2026, with output up 12.2% year-on-year. The UK approved 16 battery and pumped hydro storage projects under a long-duration electricity storage scheme, while regulators are also in talks with NESO to reform wind power trading rules to cut grid balancing costs. The UK separately sanctioned Russia's Transneft as part of nearly 300 new designations, and Western allies meeting in Paris discussed sanctions targeting tankers supplying fuel to Russia.",
+   "summary": "EU carbon EUAs eased 1.19% to $80.455/EUA, broadly in line with the softer energy complex, and have now lost 5.33% over the past month. The power sector absorbed a range of geopolitical and technology headlines. A drone attack on a UAE nuclear power plant briefly lifted oil to a two-week high, adding fresh concern about critical energy infrastructure vulnerability. Russia banned disclosure of electricity demand data and power-system operational details amid the intensifying Ukrainian drone campaign, raising grid transparency concerns. On the technology front, the US Nuclear Regulatory Commission issued its first commercial license for laser-based uranium enrichment, a potentially significant long-run development for nuclear fuel supply chains. Vestas shares crashed 15% in Copenhagen after another V236 blade failure at sea, a significant setback for offshore wind. A Chinese green-tech firm reported using AI weather forecasting to optimize renewable dispatch and cut data-center power costs.",
    "drivers": [
-    "EU EUAs gaining modestly despite softer TTF, with carbon market showing resilience on tightening supply expectations",
-    "Germany's renewables at record 65.4% generation share in Q3 2026; UK approves 16 long-duration storage projects signalling accelerating grid investment",
-    "UK sanctions on Transneft and Paris summit discussions on shadow fleet fuel supply targeting add pressure on Russian energy infrastructure"
+    "Vestas blade failure: A second V236 offshore turbine blade break sent Vestas shares down 15%, raising fresh questions about the reliability and cost trajectory of large-format offshore wind",
+    "UAE nuclear plant drone strike: An attack on a UAE nuclear facility briefly spiked oil prices and highlighted escalating risk to regional power and energy infrastructure",
+    "First US commercial laser uranium enrichment license: The NRC's approval of laser-based enrichment technology marks a potential long-term shift in nuclear fuel supply economics"
    ],
-   "headlineCount": 8,
+   "headlineCount": 10,
    "sources": [
     "ABC News - Breaking News, Latest News and Videos",
-    "DD News",
-    "EU Today"
+    "EnergyNow.com",
+    "Pragativadi",
+    "The Guardian",
+    "The Times of India",
+    "The Times of Israel"
    ]
   }
  }
