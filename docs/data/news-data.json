@@ -1,42 +1,6 @@
 {
-  "updated": "2026-12-17T18:13:32Z",
+  "updated": "2026-12-17T22:22:57Z",
   "physical": [
-    {
-      "title": "Soaring LNG Prices Push Global Coal Demand Toward Another Record High",
-      "summary": "Spiking LNG prices amid the Middle East conflict are boosting global coal demand toward another record high this year, the International Energy Agency (IEA) said in its annual Coal 2026 report on T...",
-      "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Soaring-LNG-Prices-Push-Global-Coal-Demand-Toward-Another-Record-High.html",
-      "published": "2026-12-17T09:45:00Z",
-      "sentiment": "bullish",
-      "impact": "high"
-    },
-    {
-      "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
-      "summary": "The European Union adopted its 22nd sanctions package against Russia on Thursday, adding 74 more vessels to its shadow fleet blacklist and banning EU maritime services for oil and LNG tankers insur...",
-      "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html",
-      "published": "2026-12-17T17:30:00Z",
-      "sentiment": "bullish",
-      "impact": "high"
-    },
-    {
-      "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
-      "summary": "Crude oil prices moved higher today, extending gains made earlier this week as the now-daily reports of tanker attacks in the Persian Gulf caught the attention of market participants and drew it aw...",
-      "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
-      "published": "2026-12-17T05:40:00Z",
-      "sentiment": "bullish",
-      "impact": "high"
-    },
-    {
-      "title": "U.S. LNG Attracts Another Japanese Energy Giant",
-      "summary": "Japanese oil trading major Idemitsu is interested in expanding its presence in liquefied natural gas in the United States, seeing the commodity as a long-term growth area, Bloomberg reported today,...",
-      "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/US-LNG-Attracts-Another-Japanese-Energy-Giant.html",
-      "published": "2026-12-17T08:30:00Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
     {
       "title": "IEA: India's Coal Demand to Top 1.6 Billion Tons by 2031",
       "summary": "Global coal demand growth is expected to flatline after this year\u2019s increase to record highs, but India will still be an increasingly important source of demand growth by 2031, with coal demand set...",
@@ -45,6 +9,15 @@
       "published": "2026-12-17T16:30:00Z",
       "sentiment": "bullish",
       "impact": "high"
+    },
+    {
+      "title": "AI Cuts Fusion Plasma Analysis From Hours to Seconds",
+      "summary": "Artificial intelligence is powering a clean energy revolution in two key and diametrically opposed ways. The runaway energy demand of AI data center hyperscalers is causing the public and private s...",
+      "source": "",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/AI-Cuts-Fusion-Plasma-Analysis-From-Hours-to-Seconds.html",
+      "published": "2026-12-17T22:00:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
     },
     {
       "title": "European Gas Prices Rebound as Storage Levels Dip to 56%",
@@ -56,12 +29,12 @@
       "impact": "med"
     },
     {
-      "title": "China\u2019s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps",
-      "summary": "China\u2019s emissions are expected to drop this year for the first time in a decade, as oil consumption slumps and a surge in renewables offsets a slight increase in coal-related emissions, analysts an...",
+      "title": "EU Targets 735 Shadow Fleet Vessels in New Russia Sanctions Package",
+      "summary": "The European Union adopted its 22nd sanctions package against Russia on Thursday, adding 74 more vessels to its shadow fleet blacklist and banning EU maritime services for oil and LNG tankers insur...",
       "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Chinas-Carbon-Emissions-Set-for-First-Drop-in-a-Decade-as-Oil-Demand-Slumps.html",
-      "published": "2026-12-17T11:00:00Z",
-      "sentiment": "bearish",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/EU-Targets-735-Shadow-Fleet-Vessels-in-New-Russia-Sanctions-Package.html",
+      "published": "2026-12-17T17:30:00Z",
+      "sentiment": "bullish",
       "impact": "high"
     },
     {
@@ -74,11 +47,20 @@
       "impact": "med"
     },
     {
-      "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
-      "summary": "A Russian ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was ...",
+      "title": "Russia\u2019s Refineries Run at Half Capacity as Fuel Shortages Deepen",
+      "summary": "Russian refineries are still processing crude at roughly half their nominal capacity in December, with as many as 10 major facilities shut down following Ukrainian drone attacks, leaving one of the...",
       "source": "",
-      "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
-      "published": "2026-12-17T15:00:00Z",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Refineries-Run-at-Half-Capacity-as-Fuel-Shortages-Deepen.html",
+      "published": "2026-12-17T20:00:00Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Asia Set to Drive Coal Consumption to Record High in 2027",
+      "summary": "Coal was once called \u201cking,\u201d but today most energy market observers declare it \u201cdead.\u201d While true by popular consensus, that statement is in fact wrong. The fossil fuel once supplied over half of g...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Coal/Asia-Set-to-Drive-Coal-Consumption-to-Record-High-in-2027.html",
+      "published": "2026-12-17T21:00:00Z",
       "sentiment": "bullish",
       "impact": "low"
     },
@@ -92,30 +74,30 @@
       "impact": "low"
     },
     {
-      "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
-      "summary": "China\u2019s eight national AI computing clusters could use workload flexibility for lower-sensitivity tasks to reduce data center and power costs, ease the grid congestion, and lower emissions, a new r...",
+      "title": "Britain Reverses Course on Carbon Capture, Redirects $26 Billion to Housing",
+      "summary": "Britain is pulling \u00a320 billion ($26 billion) in planned funding from carbon capture projects and redirecting it to public housing, reversing a major part of its energy policy just two years after c...",
       "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
-      "published": "2026-12-17T12:30:00Z",
-      "sentiment": "bearish",
-      "impact": "med"
-    },
-    {
-      "title": "India\u2019s Reliance Joins $7.5 Billion Oil Project in Venezuela",
-      "summary": "India\u2019s Reliance has joined ONGC, Spanish Repsol and Venezuela\u2019s PDVSA in a large-scale oil project in the Orinoco Belt. The Petrocarabobo project, which spans two heavy oil blocks in the Orinoco B...",
-      "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Reliance-Joins-75-Billion-Oil-Project-in-Venezuela.html",
-      "published": "2026-12-17T07:30:00Z",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Britain-Reverses-Course-on-Carbon-Capture-Redirects-26-Billion-to-Housing.html",
+      "published": "2026-12-17T18:30:00Z",
       "sentiment": "neutral",
       "impact": "low"
     },
     {
-      "title": "America\u2019s AI Ambitions Depend on Winning the Nuclear Energy Race",
-      "summary": "The competition between the United States and China will be decided by more than artificial intelligence (AI), advanced computing and military technology. It will also be determined by who can gene...",
+      "title": "U.S. Nuclear Technology Gains Ground in Central Asia",
+      "summary": "News about the expansion of TRIPP overshadowed perhaps a more significant development at the G20 summit for US-Central Asian relations \u2013 the growing interest of Kazakhstan and Uzbekistan in America...",
       "source": "",
-      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Americas-AI-Ambitions-Depend-on-Winning-the-Nuclear-Energy-Race.html",
-      "published": "2026-12-17T18:00:00Z",
-      "sentiment": "neutral",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/US-Nuclear-Technology-Gains-Ground-in-Central-Asia.html",
+      "published": "2026-12-17T19:00:00Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Deadly Russian Missile Strikes Overshadow Record Ukraine Prisoner Exchange",
+      "summary": "A Russian ballistic missile attack on Kyiv killed at least seven people and injured 20 others, including four children, according to Ukrainian officials, as Russia and Ukraine carried out what was ...",
+      "source": "",
+      "url": "https://oilprice.com/Geopolitics/Europe/Deadly-Russian-Missile-Strikes-Overshadow-Record-Ukraine-Prisoner-Exchange.html",
+      "published": "2026-12-17T15:00:00Z",
+      "sentiment": "bullish",
       "impact": "low"
     },
     {
@@ -135,6 +117,24 @@
       "published": "2026-12-17T14:30:00Z",
       "sentiment": "bullish",
       "impact": "med"
+    },
+    {
+      "title": "America\u2019s AI Ambitions Depend on Winning the Nuclear Energy Race",
+      "summary": "The competition between the United States and China will be decided by more than artificial intelligence (AI), advanced computing and military technology. It will also be determined by who can gene...",
+      "source": "",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Americas-AI-Ambitions-Depend-on-Winning-the-Nuclear-Energy-Race.html",
+      "published": "2026-12-17T18:00:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "France\u2019s \u20ac84 Billion Nuclear Bet Comes With a Catch",
+      "summary": "France\u2019s new nuclear programme now has an investment decision. It also has a price that appears relatively straightforward: approximately \u20ac100 per megawatt-hour. What it does not have is a straight...",
+      "source": "",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Frances-84-Billion-Nuclear-Bet-Comes-With-a-Catch.html",
+      "published": "2026-12-17T20:00:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
     }
   ],
   "geopolitics": [
@@ -148,60 +148,6 @@
       "impact": "low"
     },
     {
-      "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
-      "summary": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan The National",
-      "source": "The National",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
-      "published": "2026-12-17T08:05:43Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "\u2018Iran Depends on Access to Global Markets Far More\u2019: Bessent Mocks Tehran as Strait of Hormuz Tensions Fl",
-      "summary": "\u2018Iran Depends on Access to Global Markets Far More\u2019: Bessent Mocks Tehran as Strait of Hormuz Tensions Fl Benzinga",
-      "source": "Benzinga",
-      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRkdXQ0hPNWl4SlJrTUtsYU5rNHcza1ZZdHJIenpCOWMzbjNsbkJ3WW9DZmE4LVJkRVVzcjBDRkdaRkw4d0szYlBwY1F1MlZsTEx1YmZGeEg1TVhmTmxOYmhNSmc3OVVjTnpXZFhxYWxfU2FFRmJyLVNoc05ZQnBUNEs1N3JnOURRXzNyYUtQMkZZczVMQ2F2M2MxVFJCQnlzUFFMTHh2WUN5V3A1dWtWU2lpY0IyUlJFRzN3bmZueUxXNkQ3c0UtUjVaNm1kQVczUVluRXZVTnQ1TW5XeDl0T0xFXzc0X2JRWTlvQm9SUnhaS1dZbEJvdUpWdmtpQUdvS0VUZWlkQ0k2WEhPblBUYjQzWmxBOThBTjQ3T2I2bndIb3JQR1J1UTdVVTU?oc=5",
-      "published": "2026-12-15T09:21:12Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "On the Strait of Hormuz, Oman Becomes Iran\u2019s Sanctions Loophole",
-      "summary": "On the Strait of Hormuz, Oman Becomes Iran\u2019s Sanctions Loophole Inkstick Media",
-      "source": "Inkstick Media",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2UtYXFxRnlFVm1DbWRvTW9QOXV0bFNNYXJsbmRocHBJX0hZOW1jc2VyazlXdmd3azNFV1o3NUUxZmh3dGRFS2JKNGszcFI1UGJFa2tzTTFmRkljOHNIVnV1aWlEQ3QxYVZEbWlaMU1OTnp2QUN6OTRyd1BBcVJTVXJBZE1GTmVOZ0lsQWUwMk9tUQ?oc=5",
-      "published": "2026-12-16T09:41:15Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods",
-      "summary": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw?oc=5",
-      "published": "2026-12-16T13:04:43Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "Sanctions and War Cost Russia Up to 15% of GDP Growth.",
-      "summary": "Sanctions and War Cost Russia Up to 15% of GDP Growth. Ukraine Business News",
-      "source": "Ukraine Business News",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MUUFHcmhKYmNIdGREbVd1QkNSalRoNEFfZ2t2NThxS09kOUk3eFdoVXc5SHJ2TzBObmVvQ3pWNjgwRURaUUgtWXRONHJ1YmdpQXZNampIQ2xGT0JZTzZaaVl3dFh2MGpsLXo1OHk2b1ZZX05lazd3Rm5R0gGCAUFVX3lxTE42d2FLdTNGUWlmQ1pSQXpkdGczZmJtd0tNR3JZc0liQWZYLXVVUUkwUENyZzlKTHRFblgxUVBPM29xaHFXbjJVaVRsbFk4OHF1MUdUaFpMWHBHd3p0aWlRV2prZ0NsT3pjalRuMndUTXJZMkpialBYZlc1clUxQXkwbnc?oc=5",
-      "published": "2026-12-15T11:50:06Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "How Did the Strait of Hormuz Become a New Front in the Russian-Ukrainian War?",
-      "summary": "How Did the Strait of Hormuz Become a New Front in the Russian-Ukrainian War? uatv.ua",
-      "source": "uatv.ua",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzlpbjdZNWIyVjVTam9mQk9sQXRMY041YUMtZEVyRDVTOHp0anV1RlVyQkpPT0xyWFNPTHBsR1JKNUZndFhLWGsyN1hzQk41Y0dQZ2d4OUZhVXVDZktPd2I5TTJJV0M4VjZ4dlh4TTd3dGNHV01kRHZDWkFWV1JadlRBM0NtRXdzRUU5emFlRmR4QWt2T3JMd01uRjQ?oc=5",
-      "published": "2026-12-15T10:00:00Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
       "title": "US revokes Iran oil sanctions waiver after tanker attacks in Hormuz",
       "summary": "US revokes Iran oil sanctions waiver after tanker attacks in Hormuz New Age BD",
       "source": "New Age BD",
@@ -209,24 +155,6 @@
       "published": "2026-12-17T04:01:27Z",
       "sentiment": "neutral",
       "impact": "high"
-    },
-    {
-      "title": "EU bans entry to Russian military personnel in sweeping 22nd sanctions package",
-      "summary": "EU bans entry to Russian military personnel in sweeping 22nd sanctions package The New Voice of Ukraine",
-      "source": "The New Voice of Ukraine",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXpPV3RCVngzc1JPNk1aWlVCUlJUaE5fdndMcjAtSHA3UTJHM2IyWDltcnNHUjB5VkIzWEN4WTd5ZXhvMEtQSG12WnZXZGRKZmE2VHZDRGtfcXJrOW9FVkpsa3JGaVNCbHFZRXZjZV9yRk4teUZhdHZMNmN4TmxsbHVhb3hYd3FSX0VCbDhzY1ZfSU9XMmFtbzM3MkF6azByTzMwNm5EOUtMeDVXblV2aGRxUzFFVEZLZGxnVk5fNzlmR1JISUlfQjBJNNIBxwFBVV95cUxOQWRrVVlmOHBNbGpqamR1OUxBUnQxT2RYR1hkZXpVLXQxbHhFVWQ0M25kWktjc2w5OTlBSnRabUNWYWJDWEZBemdXRFI1S0NBNXJHYmtla2VGZDhLVEN0NWZPWEdsbko1TDRKeFNoMVFIN0tZdHZyYUxkWVpsbjdBYmF0bzdaZi1HVml0UTFiTU5USzJwMnhmOHlIbmVMN2s3a3JWdFBrZ2VLWldFTmhsQ0NNWkptSkpVaXAzU21vN1hOZ2J4aWVj?oc=5",
-      "published": "2026-12-17T12:45:00Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "Iran orders military to challenge US naval blockade",
-      "summary": "Iran orders military to challenge US naval blockade Middle East Online",
-      "source": "Middle East Online",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQUjFFOF9ERmZWamhLcU5yZEloY2VfeGFQVTNmTnE3Y3VIcEpfSzRDbFUtNnlXLWotYUE2TXhUTjlMWm54bk5sb0JrVTZuU2xCUHcxY1NKdzc0dERETl9MbXVrX3lYaGd3R1hFVnhkWUVDc1JSRnkyek14TGFDUk0xR3RMV3oxZkE2eGc?oc=5",
-      "published": "2026-12-14T21:28:07Z",
-      "sentiment": "bullish",
-      "impact": "low"
     },
     {
       "title": "Iran Says It Ordered Forces to Strike US Warships to Break Blockade",
@@ -247,11 +175,128 @@
       "impact": "low"
     },
     {
+      "title": "Sanctions and War Cost Russia Up to 15% of GDP Growth.",
+      "summary": "Sanctions and War Cost Russia Up to 15% of GDP Growth. Ukraine Business News",
+      "source": "Ukraine Business News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5MUUFHcmhKYmNIdGREbVd1QkNSalRoNEFfZ2t2NThxS09kOUk3eFdoVXc5SHJ2TzBObmVvQ3pWNjgwRURaUUgtWXRONHJ1YmdpQXZNampIQ2xGT0JZTzZaaVl3dFh2MGpsLXo1OHk2b1ZZX05lazd3Rm5R0gGCAUFVX3lxTE42d2FLdTNGUWlmQ1pSQXpkdGczZmJtd0tNR3JZc0liQWZYLXVVUUkwUENyZzlKTHRFblgxUVBPM29xaHFXbjJVaVRsbFk4OHF1MUdUaFpMWHBHd3p0aWlRV2prZ0NsT3pjalRuMndUTXJZMkpialBYZlc1clUxQXkwbnc?oc=5",
+      "published": "2026-12-15T11:50:06Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "On the Strait of Hormuz, Oman Becomes Iran\u2019s Sanctions Loophole",
+      "summary": "On the Strait of Hormuz, Oman Becomes Iran\u2019s Sanctions Loophole Inkstick Media",
+      "source": "Inkstick Media",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR2UtYXFxRnlFVm1DbWRvTW9QOXV0bFNNYXJsbmRocHBJX0hZOW1jc2VyazlXdmd3azNFV1o3NUUxZmh3dGRFS2JKNGszcFI1UGJFa2tzTTFmRkljOHNIVnV1aWlEQ3QxYVZEbWlaMU1OTnp2QUN6OTRyd1BBcVJTVXJBZE1GTmVOZ0lsQWUwMk9tUQ?oc=5",
+      "published": "2026-12-16T09:41:15Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "How Did the Strait of Hormuz Become a New Front in the Russian-Ukrainian War?",
+      "summary": "How Did the Strait of Hormuz Become a New Front in the Russian-Ukrainian War? uatv.ua",
+      "source": "uatv.ua",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNTzlpbjdZNWIyVjVTam9mQk9sQXRMY041YUMtZEVyRDVTOHp0anV1RlVyQkpPT0xyWFNPTHBsR1JKNUZndFhLWGsyN1hzQk41Y0dQZ2d4OUZhVXVDZktPd2I5TTJJV0M4VjZ4dlh4TTd3dGNHV01kRHZDWkFWV1JadlRBM0NtRXdzRUU5emFlRmR4QWt2T3JMd01uRjQ?oc=5",
+      "published": "2026-12-15T10:00:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "EU bans entry to Russian military personnel in sweeping 22nd sanctions package",
+      "summary": "EU bans entry to Russian military personnel in sweeping 22nd sanctions package The New Voice of Ukraine",
+      "source": "The New Voice of Ukraine",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQNXpPV3RCVngzc1JPNk1aWlVCUlJUaE5fdndMcjAtSHA3UTJHM2IyWDltcnNHUjB5VkIzWEN4WTd5ZXhvMEtQSG12WnZXZGRKZmE2VHZDRGtfcXJrOW9FVkpsa3JGaVNCbHFZRXZjZV9yRk4teUZhdHZMNmN4TmxsbHVhb3hYd3FSX0VCbDhzY1ZfSU9XMmFtbzM3MkF6azByTzMwNm5EOUtMeDVXblV2aGRxUzFFVEZLZGxnVk5fNzlmR1JISUlfQjBJNNIBxwFBVV95cUxOQWRrVVlmOHBNbGpqamR1OUxBUnQxT2RYR1hkZXpVLXQxbHhFVWQ0M25kWktjc2w5OTlBSnRabUNWYWJDWEZBemdXRFI1S0NBNXJHYmtla2VGZDhLVEN0NWZPWEdsbko1TDRKeFNoMVFIN0tZdHZyYUxkWVpsbjdBYmF0bzdaZi1HVml0UTFiTU5USzJwMnhmOHlIbmVMN2s3a3JWdFBrZ2VLWldFTmhsQ0NNWkptSkpVaXAzU21vN1hOZ2J4aWVj?oc=5",
+      "published": "2026-12-17T12:45:00Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods",
+      "summary": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods ABC News - Breaking News, Latest News and Videos",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPWUEwbGQzcGczbVRKcXRoNHB3QmtLMENVMzFfd0xnWmN3aWRILU5CRTRWR0pFdnhQdGFsLXJwa01WR2N1S0JCQUxxdFRkRGZHaWFlakYxMk1YdDBCRDFXQjhDeFNMZmlyWnFsVjFaY21FZUdNdDg1RXdKM1JSb19jVVFTVTJFREFfRFN3TTRVbzNpY21mYXdZVmhwYl9wM0JrTGRvLUJ30gGrAUFVX3lxTE13aGdnRGlNem9jTGFaMTYwZjc3SVZ3bGFhYVhQVnVXVVJQZ2lzVHFqT3VONnBFbWpGVUw2VE52U0xSTmozSGJSM2d6dEF6Z2FiZjF3VWdMdHRUcWRYYjhKRjltNGVNeElDNGY2UVlvLVZRUkJrZGxvTERNRDF0MUk1dTRUWWFMNnpTWTM0b1BHU0JLeTBBZVJON2s2dE5jblB5Nzl5dEFiMnNPcw?oc=5",
+      "published": "2026-12-16T13:04:43Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan",
+      "summary": "Middle East latest: Houthi attack on Saudi power plant disrupts electricity supplies in Jazan The National",
+      "source": "The National",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOR0IyTVBKTHd2SzFTOUs1ZXJDOU8tWGxEU0dBWHhjOEx4dDVBTENMOU5jcHhkRV8wbWl4eVU4WVEyT2dnRDVybU5DaVJfX3VZdG5sWjRSOE1Gdko1V3ZZcmdnZ1VScHlfcF9Zay1aRjZUOFh6ZktGTmdyWHpqTnlFSmlnY0xhTy05R1J0M3BwUEFkUQ?oc=5",
+      "published": "2026-12-16T18:46:14Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "War, latest news. Iran: eight oil tankers struck in the Strait of Hormuz in the last 24 hours",
+      "summary": "War, latest news. Iran: eight oil tankers struck in the Strait of Hormuz in the last 24 hours Il Sole 24 ORE",
+      "source": "Il Sole 24 ORE",
+      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQeUJJOWdTNkRaSnlVbDFoZ2dLTXhka05OZzdKeUNhZjdpWGNUbnFJQzg0T0NveVhBd1pNVGNGdVBoSXFhTFRHRVNkUGktN0huNjBuUU9icHkxMGpTeWdjenNRc1ZQZWxQa3pBektBMmRSNWFBRDhkRnoyNnNmby0zblVTNnFTNnVlQmNoN3IxclVqMEpORnl1emtORjlJSFh5NmtPamNWVm9IbmFHYmJNNGJLd2ZDYmlDWExnWVNFN1FBdW9BaHF6cHdEY3hzai02aUFRYXNrbzB6aS13YTNkNGlzcTZjb1pLZlBJRGY2bklwX1dFalFXRldn?oc=5",
+      "published": "2026-12-17T20:21:58Z",
+      "sentiment": "bearish",
+      "impact": "low"
+    },
+    {
+      "title": "\u2018Iran Depends on Access to Global Markets Far More\u2019: Bessent Mocks Tehran as Strait of Hormuz Tensions Fl",
+      "summary": "\u2018Iran Depends on Access to Global Markets Far More\u2019: Bessent Mocks Tehran as Strait of Hormuz Tensions Fl Benzinga",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxPRkdXQ0hPNWl4SlJrTUtsYU5rNHcza1ZZdHJIenpCOWMzbjNsbkJ3WW9DZmE4LVJkRVVzcjBDRkdaRkw4d0szYlBwY1F1MlZsTEx1YmZGeEg1TVhmTmxOYmhNSmc3OVVjTnpXZFhxYWxfU2FFRmJyLVNoc05ZQnBUNEs1N3JnOURRXzNyYUtQMkZZczVMQ2F2M2MxVFJCQnlzUFFMTHh2WUN5V3A1dWtWU2lpY0IyUlJFRzN3bmZueUxXNkQ3c0UtUjVaNm1kQVczUVluRXZVTnQ1TW5XeDl0T0xFXzc0X2JRWTlvQm9SUnhaS1dZbEJvdUpWdmtpQUdvS0VUZWlkQ0k2WEhPblBUYjQzWmxBOThBTjQ3T2I2bndIb3JQR1J1UTdVVTU?oc=5",
+      "published": "2026-12-15T09:21:12Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
       "title": "U.S. Eases Sanctions on Iranian Oil, but Progress on Nuclear Issues Is Muddy",
       "summary": "U.S. Eases Sanctions on Iranian Oil, but Progress on Nuclear Issues Is Muddy The New York Times",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPNUxzZTdkODFGWUVvRUNMa3dOWmZYTDRpQjI1LUgtZVJOc1pQWDlqMlRKV0pPLVg4dUtudWwwUHVBVXVYeWtna2pZb3RFOWhMa2ZhWUVpVmZMcFVOTmRDcnVtN0EzMkdJZWJiVzd5Nm8yRWk0ZUNNZGdvc3JtLXk3MS1BZ1VvSHc?oc=5",
       "published": "2026-12-14T22:59:31Z",
+      "sentiment": "neutral",
+      "impact": "med"
+    },
+    {
+      "title": "Iran Orders Military to Challenge US Blockade of Its Ports",
+      "summary": "Iran Orders Military to Challenge US Blockade of Its Ports BeritaJejaring.co.id",
+      "source": "BeritaJejaring.co.id",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DVUlJSTNhWmxSQ2x2b25BbHVfMDNIckhJWmlhZTROX09aXzlGWEY2aEZCekJzOUVRbEtCQm9aeDNka2RHRUN1RVZjYjlLeHV3ZXU5bUw4TmQ1TXFFQmNWd2dieXNjV2lpUFFrbjUyNFRYNU0yZkE?oc=5",
+      "published": "2026-12-16T15:27:07Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "EU has adopted its 22nd package of sanctions against Russia: energy, finance and military-industrial complex",
+      "summary": "EU has adopted its 22nd package of sanctions against Russia: energy, finance and military-industrial complex \u0426\u0435\u043d\u0437\u043e\u0440.\u041d\u0415\u0422",
+      "source": "\u0426\u0435\u043d\u0437\u043e\u0440.\u041d\u0415\u0422",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNZEFoTDRwcF80a2wwWkF3MmJpN2M5Z2tvOEEzU252d0xjLXpzaU1ad0xlYWpkRFMyX1A0cTYxX0cta2JFUVNfc3E0eVVuMWVqaWstSkhud0stUnVTV2RKYktCN19uaWQtNXFiN0JjM3Nrd0M0ZWtNakJIb0o4UmROaVZON1dvd1ZGWVBJQldoUF9PS3FlVDUwcjNMVVlTVnNhX1IxMEZocEtWYWNsa2YwSVZ5TG9BZ2VGUHpuT3Vnd0gzcTZkUnl1eTk4MGtwQQ?oc=5",
+      "published": "2026-12-17T11:14:00Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Is the Iran war accelerating the end of the oil age?",
+      "summary": "Is the Iran war accelerating the end of the oil age? Middle East Monitor",
+      "source": "Middle East Monitor",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVBZckJBUzVpQVVodDdUVzVsY1VvRXFVcDB5dllxRzNOZTZaQTkzRzc0eHVOTHJadVFwR3FfNW9DeUlyZzRHOWZVNllyWm1iWWZacTVfUlJSVGNjMGdDYmdIVVZWV205bmY4LWN0b0VaVU5Ld1ZXVHBpdWhJWG9zNkFNaTJObUNOMFdIZzRpcTYxYzVsanQxLVZTc9IBoAFBVV95cUxPN3dPcWNwRlFBa1JZMWM2b0oxUGFNTzNOamRSZVdjX2oxQ0ZIV2RLWGdPeW9iTmo2bU1pQi1pR3NGWFZmVVl6LTdZRHRyanEzTUhRMUkyRERkV3JUUXZ5eGR5WW8zdHNHZGswb1RiWVRhTVF0WjNZeXp4UC1MWDdadW9qR1dBRGpxYVFDNUdHNVlMWWRsQ2lHWk1ZWU9uQ2VE?oc=5",
+      "published": "2026-12-16T15:31:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "EU drops Russian Deputy Prime Minister Manturov, Putin aide Trutnev, and nuclear industry executives from draft of 22nd sanctions package",
+      "summary": "EU drops Russian Deputy Prime Minister Manturov, Putin aide Trutnev, and nuclear industry executives from draft of 22nd sanctions package https://theins.press/en",
+      "source": "https://theins.press/en",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qT0hSUnBCY3gtLXNMa0hldHR5SF8wNl9SdWo0SGJOMFk1dmFVZW9ldU1zUWVVUmJPeEROTkNHM1NGOU5DdWp4OHFjTQ?oc=5",
+      "published": "2026-12-16T16:31:07Z",
+      "sentiment": "bearish",
+      "impact": "med"
+    },
+    {
+      "title": "Iran takes out 30 VLCCs after nearly 200 tanker attacks in Middle East",
+      "summary": "Iran takes out 30 VLCCs after nearly 200 tanker attacks in Middle East TradeWinds News",
+      "source": "TradeWinds News",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbWwyOThiTW9Kam9ON0QwYllzMlptUVVMY01xRWY4QUx5ZzM1ZDRNN3QySXhXUUZrWkctQTdLUVRBUTRLUzAxRllnV0M5TWoxOWd5amwwVnYxMzdJQlFSeDdYdVR3Xy1hRTIzMFgtcTN0cGpTcTFKcnJXUko1S21qbXZwYm43N3lZSWtsVjJhYlFvS2ZJRmY5NWR6b0FMbmhOY0dsTGo5MkxWa3o5cWFwbE9OaGhIYXdsRF9yczZR?oc=5",
+      "published": "2026-12-15T07:31:35Z",
       "sentiment": "neutral",
       "impact": "med"
     },
@@ -265,29 +310,11 @@
       "impact": "low"
     },
     {
-      "title": "Three Tankers Damaged in Gulf as US-Iran Conflict Escalates",
-      "summary": "Three Tankers Damaged in Gulf as US-Iran Conflict Escalates EnergyNow.com",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVRBMEZTU1ZkSU45YVJobzBpREJWc1E1bEV3Q2hkY2piREhRQkhCWlN2Z3NNRW80TDZwWGZkZ1RBYnVocEVuaDF1cElrZjctVmVCWFdZbnc0XzZoS0xRSjhpcGs1Um0wX2xBWmVHNGpuQjdub2FXbjFDcC1ibDVocEV4UFc3MzYybHFsTnZMYlJ1cFd5?oc=5",
-      "published": "2026-12-14T20:42:46Z",
-      "sentiment": "bullish",
-      "impact": "med"
-    },
-    {
-      "title": "Russia\u2019s nuclear giant Rosatom still escapes EU sanctions, Kyiv\u2019s envoy says",
-      "summary": "Russia\u2019s nuclear giant Rosatom still escapes EU sanctions, Kyiv\u2019s envoy says Euromaidan Press",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM1RQWlNmQWU5LXdBT2VobHdsQlhzc2wzeHlyWkpCbXE0MlozYnY2eW5TaWJ2a3RCanJ3SDhPR3QwUGU5QU5BcWQzUlNVYnV2V3ZBcG1hdTdBTjIxSGw3cTQzVEo2dzk5djdwRkd6R3VWdGlfemVGTUFmWC1XeC15c0hIVU1zaG5yVnJwZ21fcjgxVnh2b3FULUM1MkNsS1lrcFo5Skd2UERWaWZrYTMxaGxQZw?oc=5",
-      "published": "2026-12-14T20:44:01Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "US issues fresh Iran-related sanctions as conflict flares",
-      "summary": "US issues fresh Iran-related sanctions as conflict flares DD News",
-      "source": "DD News",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1RHN2JtWEtUWWtIVWIxTmZ6TUlBMVpOR04zYVc3eDdYdTJvbldDWWhQQ1NrQ3hUaURuOHRJS1NYY1pxUFNWcGRpZmF5LXloNmJCNm5raS0tamRRM2pWd1l0ZDBSZV9vNjJ1MHVBYkdfVWt5MmVuRHRoU0lCMVk0Xy1ma19JREtnaFZB?oc=5",
-      "published": "2026-12-15T18:34:29Z",
+      "title": "EU Extends Russia Sanctions To 2029 As 3 UAE Entities Face Curbs",
+      "summary": "EU Extends Russia Sanctions To 2029 As 3 UAE Entities Face Curbs Forbes Middle East",
+      "source": "Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQkotZXVselh1TUJhd2k5U3lIZG56Mk80cjdxdm9xY1dIWDRRRHVFMHZUa256bDJnd1UyS1B3R0UyWDQzdWxoM25QYk5yemFSTVVEQUN6aGVUM3dUQkNXN0piSVUyQmpybHU5WE9Nd0NOOUliSzVRT1hrV1JtVkNnbGRtdjdkazFSX0JGR0h6QmVpLVRPWVpLdjNzRXNHT2Zudlg2aV85bnRxRzNuWmQxTWNURTB5MVZ5OU4wNGhrQzNMbG5GSlBPdFdWTUQ0RzRh?oc=5",
+      "published": "2026-12-17T19:20:31Z",
       "sentiment": "bullish",
       "impact": "med"
     },
@@ -301,33 +328,6 @@
       "impact": "low"
     },
     {
-      "title": "Is the Iran war accelerating the end of the oil age?",
-      "summary": "Is the Iran war accelerating the end of the oil age? Middle East Monitor",
-      "source": "Middle East Monitor",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLVBZckJBUzVpQVVodDdUVzVsY1VvRXFVcDB5dllxRzNOZTZaQTkzRzc0eHVOTHJadVFwR3FfNW9DeUlyZzRHOWZVNllyWm1iWWZacTVfUlJSVGNjMGdDYmdIVVZWV205bmY4LWN0b0VaVU5Ld1ZXVHBpdWhJWG9zNkFNaTJObUNOMFdIZzRpcTYxYzVsanQxLVZTc9IBoAFBVV95cUxPN3dPcWNwRlFBa1JZMWM2b0oxUGFNTzNOamRSZVdjX2oxQ0ZIV2RLWGdPeW9iTmo2bU1pQi1pR3NGWFZmVVl6LTdZRHRyanEzTUhRMUkyRERkV3JUUXZ5eGR5WW8zdHNHZGswb1RiWVRhTVF0WjNZeXp4UC1MWDdadW9qR1dBRGpxYVFDNUdHNVlMWWRsQ2lHWk1ZWU9uQ2VE?oc=5",
-      "published": "2026-12-16T15:31:00Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "Europe stops buying Russian energy, and Moscow loses $200\u2013300 billion. Yet half of Russia's next budget goes to war, Ukraine's envoy warns",
-      "summary": "Europe stops buying Russian energy, and Moscow loses $200\u2013300 billion. Yet half of Russia's next budget goes to war, Ukraine's envoy warns Euromaidan Press",
-      "source": "Euromaidan Press",
-      "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNU52cHJuTmN3RUlCYTNXUU5fcUxHVmNVcmhjR1FIeVVaeTZxOFZ1aVJSb3hKQWpsM3J2V00tYi1qcE9vNUI4N3RRdDdURUdtbEhPanQ0czNXb2ZVdUd2UWxPSXlrS2RuM0xEaTE2VVoxN2k4X0FFOURuTkthQXozOWswUFBZMGk4bUN5d3ZTQS1kN0RiSlZ4MWRhQUtDSHNUekNCeDFzNHN3Wm81M3prMVJJWUJHM1hIQ014Y25YYkNHWDYyZEJXMTdjOXZzWkxiaDZRSnZoQ19NYXIwRWRpWWFXUy1UWWVXQnJGYWhDaC1MWDZTblR1b25tSGpSZ1ZmTHc?oc=5",
-      "published": "2026-12-14T18:32:54Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "UKMTO Reports Four Confirmed Ship Attacks in Strait of Hormuz on Monday: 13 outlets compared",
-      "summary": "UKMTO Reports Four Confirmed Ship Attacks in Strait of Hormuz on Monday: 13 outlets compared NewsCord",
-      "source": "NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOGVvWGFvNEdxOFE0cEY4ZFVFeWpoNDNmRThnRzhocG1GMmVaMFBOQy14bFJCY3Z3dE5LeXl3S1d6UkNDN3A5d25VdHZiOFRxN0VjcGY2bXBJdlhMMEJLWlBWU3RLSjVrMDZvdGY3dzE0eVg3YTJ3am1KdUgzdFd0V3ZLdVZadS1UUTZTSlQ2SEFPME8tN19mVVMxeDdQM2FzenRRVDFYTXJHcDRLOTZQd3A4ZThDWkFwM3V2MS14S2pkRFExSmc?oc=5",
-      "published": "2026-12-15T17:46:28Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
       "title": "Iran threatens to break US blockade, Trump defends military action",
       "summary": "Iran threatens to break US blockade, Trump defends military action Iran International",
       "source": "Iran International",
@@ -337,24 +337,6 @@
       "impact": "low"
     },
     {
-      "title": "Iran Orders Military to Challenge US Blockade of Its Ports",
-      "summary": "Iran Orders Military to Challenge US Blockade of Its Ports BeritaJejaring.co.id",
-      "source": "BeritaJejaring.co.id",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5DVUlJSTNhWmxSQ2x2b25BbHVfMDNIckhJWmlhZTROX09aXzlGWEY2aEZCekJzOUVRbEtCQm9aeDNka2RHRUN1RVZjYjlLeHV3ZXU5bUw4TmQ1TXFFQmNWd2dieXNjV2lpUFFrbjUyNFRYNU0yZkE?oc=5",
-      "published": "2026-12-16T15:27:07Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "EU drops Russian Deputy Prime Minister Manturov, Putin aide Trutnev, and nuclear industry executives from draft of 22nd sanctions package",
-      "summary": "EU drops Russian Deputy Prime Minister Manturov, Putin aide Trutnev, and nuclear industry executives from draft of 22nd sanctions package https://theins.press/en",
-      "source": "https://theins.press/en",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1qT0hSUnBCY3gtLXNMa0hldHR5SF8wNl9SdWo0SGJOMFk1dmFVZW9ldU1zUWVVUmJPeEROTkNHM1NGOU5DdWp4OHFjTQ?oc=5",
-      "published": "2026-12-16T16:31:07Z",
-      "sentiment": "bearish",
-      "impact": "med"
-    },
-    {
       "title": "Middle East Redrawn: How the Iran War Is Changing the Regional Map",
       "summary": "Middle East Redrawn: How the Iran War Is Changing the Regional Map MM News",
       "source": "MM News",
@@ -362,6 +344,24 @@
       "published": "2026-12-15T10:47:28Z",
       "sentiment": "bullish",
       "impact": "low"
+    },
+    {
+      "title": "New Maritime Incident in Strait of Hormuz Heightens Tensions",
+      "summary": "New Maritime Incident in Strait of Hormuz Heightens Tensions \u0648\u0631\u062f\u0646\u0627",
+      "source": "\u0648\u0631\u062f\u0646\u0627",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ19UVGIxMnc2OGdnalFFR0JzamFCUDZsNnJDWHcxZGZsY3QtajRFNF94Yk04OXdfODQ0SWZ4c1liYXJHSXZmYXpjMzBkc052blRaZmJfNzFONld4a1k4R3MwdDhmejRXNXhCRlRMVzNzT1g2eDFOWjlrM0JKNzQ5VnE2MDFnYnFNcG9YWTc2Y0RjOXg0NGt4M2RXQUdrUU5saG5QQ2tNSQ?oc=5",
+      "published": "2026-12-17T07:59:19Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "US issues fresh Iran-related sanctions as conflict flares",
+      "summary": "US issues fresh Iran-related sanctions as conflict flares DD News",
+      "source": "DD News",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOa1RHN2JtWEtUWWtIVWIxTmZ6TUlBMVpOR04zYVc3eDdYdTJvbldDWWhQQ1NrQ3hUaURuOHRJS1NYY1pxUFNWcGRpZmF5LXloNmJCNm5raS0tamRRM2pWd1l0ZDBSZV9vNjJ1MHVBYkdfVWt5MmVuRHRoU0lCMVk0Xy1ma19JREtnaFZB?oc=5",
+      "published": "2026-12-15T18:34:29Z",
+      "sentiment": "bullish",
+      "impact": "med"
     }
   ]
 }
