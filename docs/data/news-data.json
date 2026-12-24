@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T19:22:50Z",
+  "updated": "2026-12-24T23:41:21Z",
   "physical": [
     {
       "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
@@ -16,15 +16,6 @@
       "source": "",
       "url": "https://oilprice.com/Energy/Natural-Gas/LNG-Glut-Pushed-Back-as-Qatars-Export-Disruptions-Drag-Into-2027.html",
       "published": "2026-12-23T21:00:00Z",
-      "sentiment": "bullish",
-      "impact": "high"
-    },
-    {
-      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
-      "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were ...",
-      "source": "",
-      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
-      "published": "2026-12-24T15:08:00Z",
       "sentiment": "bullish",
       "impact": "high"
     },
@@ -47,21 +38,21 @@
       "impact": "low"
     },
     {
+      "title": "Oil Gives Back War Premium After Tanker Attacks Spark Rally",
+      "summary": "Oil traders put the war premium back into crude this week after attacks on tankers and reported strikes on Saudi energy facilities raised the risk to Middle East supply. By Wednesday, sellers were ...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Oil-Prices/Oil-Gives-Back-War-Premium-After-Tanker-Attacks-Spark-Rally.html",
+      "published": "2026-12-24T15:08:00Z",
+      "sentiment": "bullish",
+      "impact": "high"
+    },
+    {
       "title": "Shell Joins BP in the Push to Develop Venezuela\u2019s Offshore Gas Wealth",
       "summary": "Shell has secured a new offshore natural gas exploration and production license in Venezuela, strengthening its position in the South American country as international energy majors accelerate thei...",
       "source": "",
       "url": "https://oilprice.com/Energy/Natural-Gas/Shell-Joins-BP-in-the-Push-to-Develop-Venezuelas-Offshore-Gas-Wealth.html",
       "published": "2026-12-23T16:00:00Z",
       "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
-      "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Mornings...",
-      "source": "",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
-      "published": "2026-12-24T01:00:00Z",
-      "sentiment": "bearish",
       "impact": "low"
     },
     {
@@ -74,15 +65,6 @@
       "impact": "low"
     },
     {
-      "title": "Russia\u2019s Oil Revenue Heads for Six-Year Low Despite Price Surge",
-      "summary": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of...",
-      "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
-      "published": "2026-12-23T19:00:00Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
       "title": "China Eyes Rare Earth Export Ban as U.S. Chip War Escalates",
       "summary": "Washington\u2019s latest attempt to curb China\u2019s semiconductor ambitions could backfire spectacularly, with Beijing considering sweeping new rare earth export restrictions that threaten to disrupt Weste...",
       "source": "",
@@ -92,13 +74,22 @@
       "impact": "med"
     },
     {
-      "title": "China Weighs Rare Earth Export Ban to Counter U.S. Chip Bill",
-      "summary": "China is weighing broad new rare earth export curbs, including an outright ban, to retaliate against U.S. chip legislation that Congress approved on Monday, two people familiar with the matter told...",
+      "title": "Gas Demand After 2027 Depends on Whether Will AI Pay for Itself",
+      "summary": "Wall Street is split on whether AI revenue will grow fast enough to pay for the data center buildout, which is the trillion-dollar question for future gas demand. The hyperscalers, a group Mornings...",
       "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/China-Weighs-Rare-Earth-Export-Ban-to-Counter-US-Chip-Bill.html",
-      "published": "2026-12-23T15:30:00Z",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Gas-Demand-After-2027-Depends-on-Whether-Will-AI-Pay-for-Itself.html",
+      "published": "2026-12-24T01:00:00Z",
+      "sentiment": "bearish",
+      "impact": "low"
+    },
+    {
+      "title": "Russia\u2019s Oil Revenue Heads for Six-Year Low Despite Price Surge",
+      "summary": "Russia is on track to collect its lowest annual oil and gas revenue since 2020, despite a 50% surge in Brent crude prices this year. Even a sharp recovery in tax receipts during the final months of...",
+      "source": "",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Russias-Oil-Revenue-Heads-for-Six-Year-Low-Despite-Price-Surge.html",
+      "published": "2026-12-23T19:00:00Z",
       "sentiment": "bullish",
-      "impact": "med"
+      "impact": "low"
     },
     {
       "title": "Germany's Chemical Industry Braces for a Tougher 2027",
@@ -106,15 +97,6 @@
       "source": "",
       "url": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
       "published": "2026-12-23T17:30:00Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "China Makes New Inroads Into Central Asia\u2019s Energy and Mining Sectors",
-      "summary": "Construction of the China\u2013Kyrgyzstan\u2013Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Lim...",
-      "source": "",
-      "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
-      "published": "2026-12-23T19:00:00Z",
       "sentiment": "neutral",
       "impact": "low"
     },
@@ -135,6 +117,24 @@
       "published": "2026-12-24T18:00:00Z",
       "sentiment": "bullish",
       "impact": "med"
+    },
+    {
+      "title": "Japan\u2019s Nuclear Comeback Is Running Out of Time",
+      "summary": "Japan has ambitious plans for nuclear energy expansion after more than a decade spent shifting away from it. Its nuclear energy goals support the government\u2019s plans for broader decarbonisation. How...",
+      "source": "",
+      "url": "https://oilprice.com/Alternative-Energy/Nuclear-Power/Japans-Nuclear-Comeback-Is-Running-Out-of-Time.html",
+      "published": "2026-12-24T20:00:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "China Makes New Inroads Into Central Asia\u2019s Energy and Mining Sectors",
+      "summary": "Construction of the China\u2013Kyrgyzstan\u2013Uzbekistan railway has reached the 20-percent completion point, Kyrgyz Deputy Minister of Transport and Communications Baktyluu Mombekov recently announced. Lim...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Energy-General/China-Makes-New-Inroads-Into-Central-Asias-Energy-and-Mining-Sectors.html",
+      "published": "2026-12-23T19:00:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
     }
   ],
   "geopolitics": [
@@ -148,15 +148,6 @@
       "impact": "low"
     },
     {
-      "title": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict",
-      "summary": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict Britannica",
-      "source": "Britannica",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTzlhOGZTS180cWNtVG91c2VWRVJFYlk0cW5Ba1RHUEFOSEtldU15QktQT0EzRVY1ZVdZZ0VTRHVWTVhyN1IzeU1wbmlDMUhrQ3Roc1YxcmdMUQ?oc=5",
-      "published": "2026-12-22T08:00:00Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
       "title": "The Latest: Standoff escalates after Iran closes Strait of Hormuz over US blockade",
       "summary": "The Latest: Standoff escalates after Iran closes Strait of Hormuz over US blockade WBIR",
       "source": "WBIR",
@@ -166,13 +157,13 @@
       "impact": "med"
     },
     {
-      "title": "Trump touts US naval blockade of Iran as \"single greatest in history,\" claims higher oil flow from Strait of Hormuz",
-      "summary": "Trump touts US naval blockade of Iran as \"single greatest in history,\" claims higher oil flow from Strait of Hormuz ANI News",
-      "source": "ANI News",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWktXb04wOWRQUmhjZDhmcFo3bjVmdHhDOXBWNWZnZVYwcThwR29hOHd5NlktUUhaS0ZjNXFhZXEyakVRbVZ4OEdwLVpvdjQ4NmdPaVRmazc0cG81R3ZSb282VHp4cTM2VU9LakNQb1pKRXRXUjh2Vml3R000R1VCVTA4eWdUQ3BmNzdHZlBsYy1XQmVPeEdzaVZoR1NRc1Etd3czYnJ6Y2c3RGNYYk5sZVQwNU5vOWFOMmdhZFdILWVVUjRYTVVOZ2JsWkRqM2hHRmwyWWRZYlVnRHlsXy00amtpZk5sZ3NQUC1vQnh6S2pMUFotU1FJ?oc=5",
-      "published": "2026-12-24T03:34:00Z",
+      "title": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict",
+      "summary": "2026 Iran war | Oil, Explained, United States, Israel, Strait of Hormuz, Map, & Conflict Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5nTzlhOGZTS180cWNtVG91c2VWRVJFYlk0cW5Ba1RHUEFOSEtldU15QktQT0EzRVY1ZVdZZ0VTRHVWTVhyN1IzeU1wbmlDMUhrQ3Roc1YxcmdMUQ?oc=5",
+      "published": "2026-12-22T08:00:00Z",
       "sentiment": "bullish",
-      "impact": "med"
+      "impact": "low"
     },
     {
       "title": "Iran-US conflict: Will tensions escalate again in 2027?",
@@ -184,12 +175,12 @@
       "impact": "high"
     },
     {
-      "title": "Russia, China, and the Iran War",
-      "summary": "Russia, China, and the Iran War Atlantic Council",
-      "source": "Atlantic Council",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbF9nUkRSTlNmdTVKaXBJYjR6dFNBb2JGRFF6SVczMU5ReDQ4NWVxcDI3eWx1OERzSUxTS09LdnBNOU1ZZ2otUndNYUQtd2ZHcThWYVNQbTR5ay1scXZiOHp4OGpJeURKcXlLUmdaZ3J4X1BRVUE4Z2gxNU9rUDVnQTk4Qzl4VThMSlBmNHlYVFpMSXNCcDlxTDQ0Yw?oc=5",
-      "published": "2026-12-23T15:00:00Z",
-      "sentiment": "neutral",
+      "title": "Iran\u2019s army says tanker hits mine, troops down US drone east of Strait of Hormuz",
+      "summary": "Iran\u2019s army says tanker hits mine, troops down US drone east of Strait of Hormuz Iran International",
+      "source": "Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJVWxFYlhvZnR6YUhSdDVvc0NFT1FpbnljRDVRdENFVktTb3QzNHRrNE85N0lzYm5fUmhMVkUzdl9MbnZVaGVCYUIxMzkzM3ZmdkE?oc=5",
+      "published": "2026-12-22T07:06:10Z",
+      "sentiment": "bearish",
       "impact": "low"
     },
     {
@@ -202,12 +193,12 @@
       "impact": "low"
     },
     {
-      "title": "Iran\u2019s army says tanker hits mine, troops down US drone east of Strait of Hormuz",
-      "summary": "Iran\u2019s army says tanker hits mine, troops down US drone east of Strait of Hormuz Iran International",
-      "source": "Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBJVWxFYlhvZnR6YUhSdDVvc0NFT1FpbnljRDVRdENFVktTb3QzNHRrNE85N0lzYm5fUmhMVkUzdl9MbnZVaGVCYUIxMzkzM3ZmdkE?oc=5",
-      "published": "2026-12-22T07:06:10Z",
-      "sentiment": "bearish",
+      "title": "Russia, China, and the Iran War",
+      "summary": "Russia, China, and the Iran War Atlantic Council",
+      "source": "Atlantic Council",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbF9nUkRSTlNmdTVKaXBJYjR6dFNBb2JGRFF6SVczMU5ReDQ4NWVxcDI3eWx1OERzSUxTS09LdnBNOU1ZZ2otUndNYUQtd2ZHcThWYVNQbTR5ay1scXZiOHp4OGpJeURKcXlLUmdaZ3J4X1BRVUE4Z2gxNU9rUDVnQTk4Qzl4VThMSlBmNHlYVFpMSXNCcDlxTDQ0Yw?oc=5",
+      "published": "2026-12-23T15:00:00Z",
+      "sentiment": "neutral",
       "impact": "low"
     },
     {
@@ -220,13 +211,22 @@
       "impact": "low"
     },
     {
-      "title": "Iran claims shooting down another US MQM-170 drone near Hormuz",
-      "summary": "Iran claims shooting down another US MQM-170 drone near Hormuz Gulf News",
-      "source": "Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXZ3Z05naGk5SEhUdHR2ajlhTXZmeEY0Q2JsT2t3akRLZ053Rzg1UzZVUGh1bjJaUXU3MDNEdFZvXzdsOXNiQ2pvT3puaU5BVnNpOURqRW8wVVI2R2NXZ2t5cHdhUFRPRDFXSzZCMExFQVZaczVod1ZaeWV6Y3ZvV0p6YUJtUHRIeFU1d2wzUi1iWEZ1VnBHRlpibk9nbExFTldsaTZRRWhtUdIBvAFBVV95cUxOMkU2X3dydzJYZjJIUElkZ24xd1FIY0ZHXzVxYlFIY2xtRkE0SWMtYkNhMU81dTFIMExFdHZiRVFkV2lGSW9qM2piTkRfQ0NjZVR4blp1eTRQbGdwLS1TdUJybTN4NUhWY0RxWEVJMURYMkFYTGVBelE3Wl9DNmdXTlJkM1NvdEwtMG5sUGYtVkJsSUFQcXAtcl85cFpQZDhKLU0tWEFDTGpXYzN3Q0RlTzBrNEg0eXdCOVhXdQ?oc=5",
-      "published": "2026-12-22T01:50:07Z",
-      "sentiment": "neutral",
-      "impact": "low"
+      "title": "Trump touts US naval blockade of Iran as \"single greatest in history,\" claims higher oil flow from Strait of Hormuz",
+      "summary": "Trump touts US naval blockade of Iran as \"single greatest in history,\" claims higher oil flow from Strait of Hormuz ANI News",
+      "source": "ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxQWktXb04wOWRQUmhjZDhmcFo3bjVmdHhDOXBWNWZnZVYwcThwR29hOHd5NlktUUhaS0ZjNXFhZXEyakVRbVZ4OEdwLVpvdjQ4NmdPaVRmazc0cG81R3ZSb282VHp4cTM2VU9LakNQb1pKRXRXUjh2Vml3R000R1VCVTA4eWdUQ3BmNzdHZlBsYy1XQmVPeEdzaVZoR1NRc1Etd3czYnJ6Y2c3RGNYYk5sZVQwNU5vOWFOMmdhZFdILWVVUjRYTVVOZ2JsWkRqM2hHRmwyWWRZYlVnRHlsXy00amtpZk5sZ3NQUC1vQnh6S2pMUFotU1FJ?oc=5",
+      "published": "2026-12-24T03:34:00Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Iranian President Pezeshkian draws a red line for US talks: No diplomacy under sanctions and threats",
+      "summary": "Iranian President Pezeshkian draws a red line for US talks: No diplomacy under sanctions and threats Business Upturn",
+      "source": "Business Upturn",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPZndyaWNLc1FWN2dKbUQyZkg4M0hvUXprQ2YwUzRDQjV1TkxlTGJvOXN1bUh5Z0dSYnFrLTM2Sk1VU0t4VGdhSDBwaXdpdy1FMGgxQURRRHhHQi1iNW1vVVVyMWFyUVFVa0FIbXR1UzI2SVYtYnd2ZzBSSW9VRHg3T1VHOWdtRTdGTXEySDlTcktoZlBfVDVKZGdfcUp5VGFaQnVXUHRJbzZhaXBQdWNpMFl1TEl5QlBqSld0WEVNenJsekZUdTlmMDREQWpoeEphQTFiRjd0NHVha1NLc3c0Y2tfNTR4dEJhT1E?oc=5",
+      "published": "2026-12-24T19:29:34Z",
+      "sentiment": "bullish",
+      "impact": "med"
     },
     {
       "title": "Energy briefs\u2013U.S. attack killed 4 in Iraq while Iran\u2019s energy crisis is deepening",
@@ -238,83 +238,11 @@
       "impact": "low"
     },
     {
-      "title": "Iran's War Has Given Russia a Financial Lifeline. That Doesn't Make Moscow and Beijing Its Bodyguards.",
-      "summary": "Iran's War Has Given Russia a Financial Lifeline. That Doesn't Make Moscow and Beijing Its Bodyguards. Vocal",
-      "source": "Vocal",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeE1GMWQ4ZmlDemZnWjVubmJFS3FhUEdfSDNDbXI1T3hFNU5xWHJ2TklhQ1l2V3pvRExtVk91MG1yajl2dWU1OW5Kb0hPYkRadXBoRW1RV1Q2U1hZeXlQcWZ5eFFHMFJuem90V2h0SWVsc0xfQkhhQ2RHVkxuWURqamFWSEktQUFfQTFITUdPZ1J3dHBzREN3TjhEejd2cHgtVVlNS3JXRndTWkROcU5WX3U1M1pFOUdTUU4yMVZ1SWJiT2x5Q0E?oc=5",
-      "published": "2026-12-23T08:52:14Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "Trump Warns Zelensky: He \u2018Better Damn Well Stop\u2019 Attacking Russian Oil Refineries, Calls for New Ukrainian Leader",
-      "summary": "Trump Warns Zelensky: He \u2018Better Damn Well Stop\u2019 Attacking Russian Oil Refineries, Calls for New Ukrainian Leader EnergyNow.com",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZDh1aUxQWkpMaXlvZnRBbUhzNE55WU9jZUFVa1M5YzlydVdpcjlTRkYxeFFjeGluVnFuVG4tQ3NxWWRyUW8tRTdWSW52eVhHbzJLM1RuUnNZN0pYTDlydE9CN0l1Z05mZjNfSHgyX3p3dDZGQXpGR1h3c0RLMDRGRlgzWkt3b0VfOTZvYzZrTDRLb0RRSE1QakxrdFkzX2U3V1B1Rkt4d0ZCYmYzMFhiTFNjYVQteU9FamY0enJMVmhlOEhrTFdra0tfM3ByVEhIQVZiMG1mcw?oc=5",
-      "published": "2026-12-23T16:42:02Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "Iran threatens Gulf oil terminals as US battles drone attacks",
-      "summary": "Iran threatens Gulf oil terminals as US battles drone attacks scanx.trade",
-      "source": "scanx.trade",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMHl1LWhrbEVHZ25jcHVONU01MDhuWFk0bm5BLUY2WmZtQ1RBcGRlSDdtb3doVm9GZnNocldXX2kzQThCQ2hiUkMwel9MVmZvbU8wWGZNVnJjdFlvSjBGV1hRUTdPaV9waXdKazJPRlpaRzBtMFo5RUZYZ3BMeEMxb3RpcEd4VFRMclJkTWJRazl4d1RsdHN6c0VGUXhlUTI2NDJNZjlOREttbXE5c0RhTFF0MjliR1dK?oc=5",
-      "published": "2026-12-22T13:21:23Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "Three Quds Force commanders killed in reported US strike in Iraq, officials say",
-      "summary": "Three Quds Force commanders killed in reported US strike in Iraq, officials say Iran International",
-      "source": "Iran International",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tWF9VaDJOYlh5cldJZzVzTWo4cks3VUY0OVpnVDJMMXN2N29xNjdXZGNuQWl5bTV4c1VLcVdJR1kzSlRyLU5rdExYLVJ5TFpWRkE?oc=5",
-      "published": "2026-12-22T13:59:01Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "Oil Hits Four-Week High as US-Iran Conflict Escalates",
-      "summary": "Oil Hits Four-Week High as US-Iran Conflict Escalates EnergyNow.com",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQy01UEF6ZmZXakRJbEhwaVpocWR1UVNRTnVucWFlU2Fpcl8tbF9TbW1yR1JSWEZVc0ItdDc5bUpmcE96SWI1czlDVzh0amFKSnhWSkIyTFJGemdnTkpndlZ2REhFdk8tVDF5QWtzejFIN0xDLTRHajZwYm9oaFBScGE3dGJJQkdWMHByTw?oc=5",
-      "published": "2026-12-22T18:58:01Z",
-      "sentiment": "bullish",
-      "impact": "med"
-    },
-    {
       "title": "TEMPORARY DEAL \u2013 US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies",
       "summary": "TEMPORARY DEAL \u2013 US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies EnergyNow.com",
       "source": "EnergyNow.com",
       "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQejE2ckRVdEhMTlM1dExrQlhHTjIwdk11M24waFF4VV9oSTNxRVBFMGNwYW9fTVhLcXVsd21VaUR0QVFackNpWVluc1I0MWZSdmZpTWpTM0JWTFNSZVh0d3pZYTNRMWRGeEQ4amlsM29kb01KZC01WHJnYW0waTlPbHZ3TDdnV21od0k5QVB0Q1hWSGZvbXc1YUtlNl8xZXJQandFS2otQ3dzMDdsUzRvTGZ3MzJVYUxwRFE?oc=5",
       "published": "2026-12-24T16:04:12Z",
-      "sentiment": "bullish",
-      "impact": "med"
-    },
-    {
-      "title": "Trump Renews Threats Against Iran Amid Hormuz Tensions",
-      "summary": "Trump Renews Threats Against Iran Amid Hormuz Tensions teleSUR English",
-      "source": "teleSUR English",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxeE5OTFlqZjZPY1llczZYQ3JEY2hyZzJRcjNRYkZ0ZHVOZGFYR2JfYkhtUDYtTHZqU3lyV2tBaWc5V19idEFfV1RBemxfdlhTQjNNZThtNDZCSVIyRW1oc1F2RFE0QWZLeS1LMjBmUGhXQ1U?oc=5",
-      "published": "2026-12-24T08:52:27Z",
-      "sentiment": "bullish",
-      "impact": "med"
-    },
-    {
-      "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant",
-      "summary": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant EnergyNow.com",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
-      "published": "2026-12-23T21:35:14Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "Three Tankers Damaged in Gulf as US-Iran Conflict Escalates",
-      "summary": "Three Tankers Damaged in Gulf as US-Iran Conflict Escalates EnergyNow.com",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVRBMEZTU1ZkSU45YVJobzBpREJWc1E1bEV3Q2hkY2piREhRQkhCWlN2Z3NNRW80TDZwWGZkZ1RBYnVocEVuaDF1cElrZjctVmVCWFdZbnc0XzZoS0xRSjhpcGs1Um0wX2xBWmVHNGpuQjdub2FXbjFDcC1ibDVocEV4UFc3MzYybHFsTnZMYlJ1cFd5?oc=5",
-      "published": "2026-12-22T18:34:54Z",
       "sentiment": "bullish",
       "impact": "med"
     },
@@ -328,6 +256,69 @@
       "impact": "med"
     },
     {
+      "title": "Trump Warns Zelensky: He \u2018Better Damn Well Stop\u2019 Attacking Russian Oil Refineries, Calls for New Ukrainian Leader",
+      "summary": "Trump Warns Zelensky: He \u2018Better Damn Well Stop\u2019 Attacking Russian Oil Refineries, Calls for New Ukrainian Leader EnergyNow.com",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOZDh1aUxQWkpMaXlvZnRBbUhzNE55WU9jZUFVa1M5YzlydVdpcjlTRkYxeFFjeGluVnFuVG4tQ3NxWWRyUW8tRTdWSW52eVhHbzJLM1RuUnNZN0pYTDlydE9CN0l1Z05mZjNfSHgyX3p3dDZGQXpGR1h3c0RLMDRGRlgzWkt3b0VfOTZvYzZrTDRLb0RRSE1QakxrdFkzX2U3V1B1Rkt4d0ZCYmYzMFhiTFNjYVQteU9FamY0enJMVmhlOEhrTFdra0tfM3ByVEhIQVZiMG1mcw?oc=5",
+      "published": "2026-12-23T16:42:02Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "Iran's War Has Given Russia a Financial Lifeline. That Doesn't Make Moscow and Beijing Its Bodyguards.",
+      "summary": "Iran's War Has Given Russia a Financial Lifeline. That Doesn't Make Moscow and Beijing Its Bodyguards. Vocal",
+      "source": "Vocal",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNeE1GMWQ4ZmlDemZnWjVubmJFS3FhUEdfSDNDbXI1T3hFNU5xWHJ2TklhQ1l2V3pvRExtVk91MG1yajl2dWU1OW5Kb0hPYkRadXBoRW1RV1Q2U1hZeXlQcWZ5eFFHMFJuem90V2h0SWVsc0xfQkhhQ2RHVkxuWURqamFWSEktQUFfQTFITUdPZ1J3dHBzREN3TjhEejd2cHgtVVlNS3JXRndTWkROcU5WX3U1M1pFOUdTUU4yMVZ1SWJiT2x5Q0E?oc=5",
+      "published": "2026-12-23T08:52:14Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "Iran claims shooting down another US MQM-170 drone near Hormuz",
+      "summary": "Iran claims shooting down another US MQM-170 drone near Hormuz Gulf News",
+      "source": "Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWXZ3Z05naGk5SEhUdHR2ajlhTXZmeEY0Q2JsT2t3akRLZ053Rzg1UzZVUGh1bjJaUXU3MDNEdFZvXzdsOXNiQ2pvT3puaU5BVnNpOURqRW8wVVI2R2NXZ2t5cHdhUFRPRDFXSzZCMExFQVZaczVod1ZaeWV6Y3ZvV0p6YUJtUHRIeFU1d2wzUi1iWEZ1VnBHRlpibk9nbExFTldsaTZRRWhtUdIBvAFBVV95cUxOMkU2X3dydzJYZjJIUElkZ24xd1FIY0ZHXzVxYlFIY2xtRkE0SWMtYkNhMU81dTFIMExFdHZiRVFkV2lGSW9qM2piTkRfQ0NjZVR4blp1eTRQbGdwLS1TdUJybTN4NUhWY0RxWEVJMURYMkFYTGVBelE3Wl9DNmdXTlJkM1NvdEwtMG5sUGYtVkJsSUFQcXAtcl85cFpQZDhKLU0tWEFDTGpXYzN3Q0RlTzBrNEg0eXdCOVhXdQ?oc=5",
+      "published": "2026-12-22T01:50:07Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "Trump Renews Threats Against Iran Amid Hormuz Tensions",
+      "summary": "Trump Renews Threats Against Iran Amid Hormuz Tensions teleSUR English",
+      "source": "teleSUR English",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAxeE5OTFlqZjZPY1llczZYQ3JEY2hyZzJRcjNRYkZ0ZHVOZGFYR2JfYkhtUDYtTHZqU3lyV2tBaWc5V19idEFfV1RBemxfdlhTQjNNZThtNDZCSVIyRW1oc1F2RFE0QWZLeS1LMjBmUGhXQ1U?oc=5",
+      "published": "2026-12-24T08:52:27Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Oil Hits Four-Week High as US-Iran Conflict Escalates",
+      "summary": "Oil Hits Four-Week High as US-Iran Conflict Escalates EnergyNow.com",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQy01UEF6ZmZXakRJbEhwaVpocWR1UVNRTnVucWFlU2Fpcl8tbF9TbW1yR1JSWEZVc0ItdDc5bUpmcE96SWI1czlDVzh0amFKSnhWSkIyTFJGemdnTkpndlZ2REhFdk8tVDF5QWtzejFIN0xDLTRHajZwYm9oaFBScGE3dGJJQkdWMHByTw?oc=5",
+      "published": "2026-12-22T18:58:01Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Three Tankers Damaged in Gulf as US-Iran Conflict Escalates",
+      "summary": "Three Tankers Damaged in Gulf as US-Iran Conflict Escalates EnergyNow.com",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQVRBMEZTU1ZkSU45YVJobzBpREJWc1E1bEV3Q2hkY2piREhRQkhCWlN2Z3NNRW80TDZwWGZkZ1RBYnVocEVuaDF1cElrZjctVmVCWFdZbnc0XzZoS0xRSjhpcGs1Um0wX2xBWmVHNGpuQjdub2FXbjFDcC1ibDVocEV4UFc3MzYybHFsTnZMYlJ1cFd5?oc=5",
+      "published": "2026-12-22T18:34:54Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Iran threatens Gulf oil terminals as US battles drone attacks",
+      "summary": "Iran threatens Gulf oil terminals as US battles drone attacks scanx.trade",
+      "source": "scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNMHl1LWhrbEVHZ25jcHVONU01MDhuWFk0bm5BLUY2WmZtQ1RBcGRlSDdtb3doVm9GZnNocldXX2kzQThCQ2hiUkMwel9MVmZvbU8wWGZNVnJjdFlvSjBGV1hRUTdPaV9waXdKazJPRlpaRzBtMFo5RUZYZ3BMeEMxb3RpcEd4VFRMclJkTWJRazl4d1RsdHN6c0VGUXhlUTI2NDJNZjlOREttbXE5c0RhTFF0MjliR1dK?oc=5",
+      "published": "2026-12-22T13:21:23Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
       "title": "Trump Calls for Replacing Ukraine\u2019s Zelenskyy in Tussle Over Diesel Deal With Russia",
       "summary": "Trump Calls for Replacing Ukraine\u2019s Zelenskyy in Tussle Over Diesel Deal With Russia EnergyNow.com",
       "source": "EnergyNow.com",
@@ -337,11 +328,20 @@
       "impact": "low"
     },
     {
-      "title": "US says Iran war is nowhere near resolution, 8 countries call end to ship attacks",
-      "summary": "US says Iran war is nowhere near resolution, 8 countries call end to ship attacks Shipping Telegraph",
-      "source": "Shipping Telegraph",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNTWxJbGhWS2lsSThOXzBPaklrV1FqU1FtSlczN2xja1Rxb01KZTdGWktoeHZKbXljcmZMLVlOMzdnMWtxNTJKQzNRemZYckVqZDJhb2p2R2Nnb1R1cFdBRmNIWlZBX0dvb0EtbXg3MndtUXNxSkU3SHQtbDZJLU1Lb2h0cUp2M1dkVkhKaXFZNnlObVl0cTdKU3hfdGwzUUZWODlOR2EtdTBQMGVFOTRWWWdEOXlTMVFWaEV4RjVZbktkQnV2bGxN?oc=5",
-      "published": "2026-12-22T01:58:47Z",
+      "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant",
+      "summary": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant EnergyNow.com",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+      "published": "2026-12-23T21:35:14Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "Oman, Pakistan reaffirm efforts for peaceful resolution to Iran conflict, Hormuz crisis",
+      "summary": "Oman, Pakistan reaffirm efforts for peaceful resolution to Iran conflict, Hormuz crisis A News",
+      "source": "A News",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPMWlJdVc5akRObXFhcWxscWtDSlhZQjItR3FDLVczMjNMd29wLTFROURuTWRCZmhrQ1hobzA3eUJPdXY4dXdPTVFFeUY3Nlc4ZkVzWXlzX1c0MzFrY3RkYy1MLXJBWmRJZnNrSVd6dnJRcTFyR3hCcWRzdDdzc3ZDWHNhb2pZWm5HVk9fUUEwaE92V0hoM2o2d2ZKN0N0NWtkcnZLOVRiUXV1bFVMS2ltWFJSYnBFMDYzRUNXc2owbUlSeGE4TDlmR3Vnc250Z9IB0wFBVV95cUxQTG1UcTMybjZyZDloOUd6dXhqN19palkwb1huTklMVk9NNXI1WFNHS19sRVJLVUQ4YU14ak04QTU2ckxaZnA0enZpbVp5cXNCc3lKeDZ5ZEVvc0Y5V3VNNFYxSjFRSmV1NG9EWmF6clRiTWZmLVQyQ1JXWm8xUWdGU0ZzRzAzXzRKeUlCZzF1NmRZTGlybnFiX08zUW9GYVltclFCWFN0Si1CQURUbDkwNFBtdjBFYkRKdlMyX2poUGtVZVpOSjdyd2szWE84YUpkVHRv?oc=5",
+      "published": "2026-12-22T17:48:36Z",
       "sentiment": "bullish",
       "impact": "low"
     },
