@@ -1,15 +1,6 @@
 {
-  "updated": "2027-01-01T20:40:27Z",
+  "updated": "2027-01-02T01:49:14Z",
   "physical": [
-    {
-      "title": "US Petroleum Inventories See Major Growth As Year Ends",
-      "summary": "Crude oil inventories in the United States saw an increase of 5 million barrels during the week ending December 25, according to new data from the U.S. Energy Information Administration (EIA) relea...",
-      "source": "",
-      "url": "https://oilprice.com/Energy/Crude-Oil/US-Petroleum-Inventories-See-Major-Growth-As-Year-Ends.html",
-      "published": "2026-12-30T15:56:00Z",
-      "sentiment": "bearish",
-      "impact": "low"
-    },
     {
       "title": "Brazil's Pre-Salt Mero Oilfield Tops 800,000 Barrels a Day",
       "summary": "Petrobras has raised output at Brazil's pre-salt Mero field above 800,000 barrels a day, two months after scheduled shutdowns there ended a four-month run of national production records. Mero, the ...",
@@ -27,15 +18,6 @@
       "published": "2026-12-31T09:30:00Z",
       "sentiment": "bullish",
       "impact": "low"
-    },
-    {
-      "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
-      "summary": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.7...",
-      "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
-      "published": "2026-12-31T09:28:00Z",
-      "sentiment": "bullish",
-      "impact": "med"
     },
     {
       "title": "China\u2019s Diesel Exports Set for 40% Jump in January",
@@ -56,15 +38,6 @@
       "impact": "med"
     },
     {
-      "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
-      "summary": "Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the...",
-      "source": "",
-      "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
-      "published": "2026-12-30T18:00:00Z",
-      "sentiment": "bearish",
-      "impact": "low"
-    },
-    {
       "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
       "summary": "Mexico is getting on track to expand its renewable energy capacity, but after spending the last few years focusing mainly on oil and gas development, the Latin American country is now playing catch...",
       "source": "",
@@ -74,12 +47,30 @@
       "impact": "low"
     },
     {
-      "title": "Germany Faces Daily Attacks on Its Grids",
-      "summary": "German grid operators face attempts at cyber and physical attacks on their assets every day, which has become the new normal, the top executive of the biggest grid operator in Germany told the Fina...",
+      "title": "Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes",
+      "summary": "Oil prices climbed more than 5% on Thursday, the last trading day of 2026, after reports that President Donald Trump is considering a return to major military strikes on Iran. Brent crude rose $4.7...",
       "source": "",
-      "url": "https://oilprice.com/Latest-Energy-News/World-News/Germany-Faces-Daily-Attacks-on-Its-Grids.html",
-      "published": "2026-12-30T16:30:00Z",
+      "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html",
+      "published": "2026-12-31T09:28:00Z",
       "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Russia's Biggest Arctic LNG Plant Slows Before EU Ban",
+      "summary": "Russia's largest Arctic LNG plant loaded a third fewer cargoes last week than a year earlier, days before the European Union shuts it out of its biggest market. Yamal LNG loaded four cargoes in the...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Natural-Gas/Russias-Biggest-Arctic-LNG-Plant-Slows-Before-EU-Ban.html",
+      "published": "2026-12-30T18:00:00Z",
+      "sentiment": "bearish",
+      "impact": "low"
+    },
+    {
+      "title": "Democrats Prepare to Challenge Trump\u2019s Grip on US Foreign Policy",
+      "summary": "When the 120th US Congress is sworn in on January 3, Democrats will take control of both chambers with their largest House majority in decades and their largest Senate majority since 2009, opening ...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Energy-General/Democrats-Prepare-to-Challenge-Trumps-Grip-on-US-Foreign-Policy.html",
+      "published": "2027-01-01T22:00:00Z",
+      "sentiment": "neutral",
       "impact": "low"
     },
     {
@@ -89,6 +80,42 @@
       "url": "https://oilprice.com/Geopolitics/Europe/Europes-New-Russia-Sanctions-Reveal-a-Deeper-Security-Fear.html",
       "published": "2026-12-31T10:36:51Z",
       "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "Recruitment Giant Warns AI Is \u2018Devouring\u2019 British Jobs",
+      "summary": "UK jobs are being \u201cdevoured\u201d by artificial intelligence as more sectors are being affected than previously expected, the boss of the country\u2019s biggest recruitment firm has warned. Speaking to the B...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
+      "published": "2026-12-30T17:00:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "Trump\u2019s Proposed 50% Tariffs Threaten North America\u2019s Auto Industry",
+      "summary": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump\u2019s proposed tariff increases could severely disrupt manufacturing on both sides of the borde...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+      "published": "2026-12-31T22:00:00Z",
+      "sentiment": "bearish",
+      "impact": "low"
+    },
+    {
+      "title": "Libya\u2019s Oil Revival Faces a Crisis of Confidence",
+      "summary": "With Africa\u2019s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent\u2019s most promising frontiers for oil and gas exploration. The February licensing round ...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
+      "published": "2027-01-01T00:00:00Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "Cuba\u2019s Critical Minerals Come Under Scrutiny After U.S. Strike",
+      "summary": "The U.S. strike on Cuba has brought into sharp focus the Cuba-China trade in critical minerals and energy as analysts question whether Cuba\u2019s cobalt and nickel deposits may have played a role in th...",
+      "source": "",
+      "url": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
+      "published": "2027-01-01T23:00:00Z",
+      "sentiment": "neutral",
       "impact": "low"
     },
     {
@@ -108,69 +135,15 @@
       "published": "2026-12-31T16:00:00Z",
       "sentiment": "neutral",
       "impact": "low"
-    },
-    {
-      "title": "Trump\u2019s Proposed 50% Tariffs Threaten North America\u2019s Auto Industry",
-      "summary": "U.S. auto industry leaders are joining their Canadian counterparts in warning that President Donald Trump\u2019s proposed tariff increases could severely disrupt manufacturing on both sides of the borde...",
-      "source": "",
-      "url": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
-      "published": "2026-12-31T22:00:00Z",
-      "sentiment": "bearish",
-      "impact": "low"
-    },
-    {
-      "title": "Recruitment Giant Warns AI Is \u2018Devouring\u2019 British Jobs",
-      "summary": "UK jobs are being \u201cdevoured\u201d by artificial intelligence as more sectors are being affected than previously expected, the boss of the country\u2019s biggest recruitment firm has warned. Speaking to the B...",
-      "source": "",
-      "url": "https://oilprice.com/Energy/Energy-General/Recruitment-Giant-Warns-AI-Is-Devouring-British-Jobs.html",
-      "published": "2026-12-30T17:00:00Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "Libya\u2019s Oil Revival Faces a Crisis of Confidence",
-      "summary": "With Africa\u2019s largest proven crude reserves and vast areas still unexplored, Libya remains one of the continent\u2019s most promising frontiers for oil and gas exploration. The February licensing round ...",
-      "source": "",
-      "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
-      "published": "2027-01-01T00:00:00Z",
-      "sentiment": "neutral",
-      "impact": "low"
     }
   ],
   "geopolitics": [
-    {
-      "title": "Iran-backed Houthis attack four Saudi cities in expansion of Middle East war",
-      "summary": "Iran-backed Houthis attack four Saudi cities in expansion of Middle East war DD News",
-      "source": "DD News",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWDh6Q3N1cGNPRnRIWVJGd0dXQmxwTWdPLXBOcHc0WGc1Q192bkE3NlVPNS1lUXpLdUVIcVBCaXBoSzMzcUJUT2FLbjNNX1owR2Vfd1BVSmxZaTB6aEZqdVNJVlRHaHJNSjRJNm55Z2pZSlBfYW9jTGtZMGp1UjA4V3VKeENyS2wyMXVQaTIwTTJLYUFDdlNDaVJCVXhvVWZ0QUlkeQ?oc=5",
-      "published": "2026-12-30T18:27:16Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
     {
       "title": "Iran warns of a \u201cpainful\u201d Middle East war as Trump weighs new military strikes",
       "summary": "Iran warns of a \u201cpainful\u201d Middle East war as Trump weighs new military strikes mibolsillo.co",
       "source": "mibolsillo.co",
       "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPS0FZbWxLUzZiR0RoZWZVQmdNSV9rSDlWTFEzcW41TlVpZ2xpYVUyZ0E3cnVsWGJUMzFlTjZDX1dkNGwwNTZIZHRmUERlaWNlQlBBNXp2aTFQdXZWYnotakxpQUVYNXA4U0ltRlNpUDk4OUppamQtMjFMa1RoM0NnaF8xYXpsLUN0T0JkM2FlS2ROc1lGNnRtNzBJdlM5OHY5V1dSQmRQZFpBN2VkSXBOdmhXMXo3a0xtVjc4aG53?oc=5",
       "published": "2026-12-31T14:04:00Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "The EU called Russian strikes between ceasefires cynical and warned Moscow of new sanctions",
-      "summary": "The EU called Russian strikes between ceasefires cynical and warned Moscow of new sanctions \u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-      "source": "\u0423\u043a\u0440\u0430\u0457\u043d\u0441\u044c\u043a\u0456 \u041d\u0430\u0446\u0456\u043e\u043d\u0430\u043b\u044c\u043d\u0456 \u041d\u043e\u0432\u0438\u043d\u0438 (\u0423\u041d\u041d)",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQUxBNGljcTRybjhEc3l2LVgyRlJTd2lTbUNDd0JvVWJVS1JuM2UtWGlMelYydGYtQjQxR1pwOG9wU0NOamZ0U0JvNm5YT1ZrZGpUeUFOTmNMWnNzd1BQNk5pOWVzNlhtRFM4WWVHN3lqb240b0NaeW1hYzV0aVVNbTdEREs1Y1VPYmlMVjk3UEc1UERybm1NcXJLVG5pa3VSMkg5R0QycFM3WGd0QmpHaHhTRULSAbMBQVVfeXFMT3U1YzRFeElhQnlVVEtIeWZzcVQ5OExBUnpZVkFWcTRIbktqUGJPVVo2ZktTX2hqY1p1QVVhbGlhZFBld3VNVjdzcXRKY1A1T3otRDN4aFpXaXoxQklKTmNfS1RpOUFEV3BrUjNEd0d5Y3pIcm14ZHlOWnlsRm93Tkw2SVpHMmppX2UzaHdSRE1hV1k4cHVkMkZoZmdfLUdKMTljNU0zTVl5XzlPazJiSzdRb28?oc=5",
-      "published": "2026-12-29T23:15:49Z",
-      "sentiment": "bearish",
-      "impact": "med"
-    },
-    {
-      "title": "Houthi warning to Saudi ports raises Red Sea shipping fears",
-      "summary": "Houthi warning to Saudi ports raises Red Sea shipping fears Gulf News",
-      "source": "Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckp3ejUyZ2Q4ZW9IX3FmcmdLV1ljSm9FR1NvU21YRjRGZDZob2hSaDN4TkFtcEVyUXZSOGd5bktZdlVVLW1xb1lkOHN6ZGF0TjBrNmdPQVZwVmJxR0VaUWE2Ty1BRkQxQ2RONk8zcUJGdTdKZElhbWJTWXpTdlppTHdYNVZiRVFEYWU3NnIzN3I3WmtFbk1BdEg2WG11WF9VaWUyZU92dU1GWDlrb1HSAcMBQVVfeXFMTWN4cHF1c1ZnVVhKUkFFWEhpU1dJYkdlYUJKUWg4RHJSTUlId0hteDZxUTFvZkJFb0hHSkJZSk1sT2JKOFpPNzhpM2xhTnYwb0U0T0w5Q1BIU2s2Ti1ZakduT2RHWndaa01FbGpMNTh4UVU3eVdMQTFGajBfSXN2WDNpOFUyYmxRb2NBcEJXbHZPSFlLWXJpQ29YRTJTaVFlNVFqLTg5N2lNUWl5NXhyVjJ2UzZvQlNaNC1rREgwRFF6dFln?oc=5",
-      "published": "2026-12-30T14:27:10Z",
       "sentiment": "neutral",
       "impact": "low"
     },
@@ -184,6 +157,33 @@
       "impact": "low"
     },
     {
+      "title": "Trump Weighs New Iran Strikes as Shipping Attacks Escalate",
+      "summary": "Trump Weighs New Iran Strikes as Shipping Attacks Escalate Peradaban.id",
+      "source": "Peradaban.id",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9QUkI4YWI1dUF2dXp2MGpsWjc3ZFc3cFY3ZFJ2VlYzOVViSmtvRE9uQ0JINFM4Q2szLVEtNmtidUVHM1lFUFZYaU83cFgybmRqTnJVQ1VFeDlBcnRLOFVKTEZGYw?oc=5",
+      "published": "2027-01-01T00:13:39Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Houthi warning to Saudi ports raises Red Sea shipping fears",
+      "summary": "Houthi warning to Saudi ports raises Red Sea shipping fears Gulf News",
+      "source": "Gulf News",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPckp3ejUyZ2Q4ZW9IX3FmcmdLV1ljSm9FR1NvU21YRjRGZDZob2hSaDN4TkFtcEVyUXZSOGd5bktZdlVVLW1xb1lkOHN6ZGF0TjBrNmdPQVZwVmJxR0VaUWE2Ty1BRkQxQ2RONk8zcUJGdTdKZElhbWJTWXpTdlppTHdYNVZiRVFEYWU3NnIzN3I3WmtFbk1BdEg2WG11WF9VaWUyZU92dU1GWDlrb1HSAcMBQVVfeXFMTWN4cHF1c1ZnVVhKUkFFWEhpU1dJYkdlYUJKUWg4RHJSTUlId0hteDZxUTFvZkJFb0hHSkJZSk1sT2JKOFpPNzhpM2xhTnYwb0U0T0w5Q1BIU2s2Ti1ZakduT2RHWndaa01FbGpMNTh4UVU3eVdMQTFGajBfSXN2WDNpOFUyYmxRb2NBcEJXbHZPSFlLWXJpQ29YRTJTaVFlNVFqLTg5N2lNUWl5NXhyVjJ2UzZvQlNaNC1rREgwRFF6dFln?oc=5",
+      "published": "2026-12-30T14:27:10Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "US and Israel Resume Strikes on Iran as Conflict Escalates",
+      "summary": "US and Israel Resume Strikes on Iran as Conflict Escalates GreekReporter.com",
+      "source": "GreekReporter.com",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAtMm1nU1ZGTkRhY1ZfcGcxeWFCT09EQUpfQnIwd0JybEc0amswVTJWM3pZYkFDRGJ4QTVNR2Q0UjNKYmp2M0FMWm1wVVpGZEdCcV9yQTBnNnVWeW9STVFwMmZad3FjLXAxUS1IMTJ6TUxlZTh0MnZXYjVyQno1M1k?oc=5",
+      "published": "2027-01-01T23:52:37Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
       "title": "Zelenskyy calls for more air defence, tougher sanctions after massive Russian attack on Ukraine",
       "summary": "Zelenskyy calls for more air defence, tougher sanctions after massive Russian attack on Ukraine Big News Network.com",
       "source": "Big News Network.com",
@@ -191,6 +191,15 @@
       "published": "2026-12-30T17:53:00Z",
       "sentiment": "bullish",
       "impact": "med"
+    },
+    {
+      "title": "'We Are Ready For War': Iran Dares Trump Amid Talk Of Fresh Military Strikes",
+      "summary": "'We Are Ready For War': Iran Dares Trump Amid Talk Of Fresh Military Strikes Outlook India",
+      "source": "Outlook India",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOcjRBbW9WXzZIYlpvQ0RPYUwtazJTeGM1bDZrUUxMNjdwSGhSVDdZU3F2Zm1Nd1F0bGxBYXJCWDN3T04yczhyTHVwWlAyV0pwbVRWZGxDU1hyVDBXS0wyYjZOUWNsMGF3VXhNNC1KLXhlUWM0RzJ3d2FPOW16Wld3NzVkb3oxNnZ2T0ZLS28wOEpXOUhPX2ZqWmpQMTY4b1dFRV9yZ2xnNVZiTWt0VTBLYTBrWVB5OXfSAcQBQVVfeXFMTzJ0M2JxajB2SDR2MnV4RVo2R1A4aTlNdFZfZGxHRlNBM2RnVXpPSDhCbE11VG9MbkR6d215Z2VFZzYzbjNUX3lyQkRtQVlNeEt6dGxwNHlFeWhRcVU3UWx5RDctYllnUU9kMXdacWFCQU9HRm5RdkRZbHdUSG90NXdHSENJSzFnY01oT1dsYTYzQldhblhObkFXdXRxZ1JGa0luTW93VWcwN3l0TFZWZE5iVGhRcDBNWmVZMFVRSTJYcGRWRA?oc=5",
+      "published": "2026-12-31T19:06:24Z",
+      "sentiment": "neutral",
+      "impact": "low"
     },
     {
       "title": "'Big concern': How the Iran war and Strait of Hormuz closure could drive up prices for helium, fertilizer and other goods",
@@ -206,52 +215,16 @@
       "summary": "Iran \u2018Ready for War,\u2019 Foreign Minister Says, as Trump Considers Renewed Strikes The New York Times",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdHVTTFUyY3FmV2VqNDlmME9JeXNhUnFHYm4wZXpMNWxmM19sbjM2R0VIdnpUZVo5Q1JXaHVMSzRFVHl6MnBSd19qZkxBZHQzOFBqdUV4QWJNcUJmVVhwQXZGeXpobG5WRkVGV1VtcUFtemxtWVcycUtpT1JiVzVpdmVyVG8wUlgtMW92TVRTSkhoLWlDMVE?oc=5",
-      "published": "2026-12-31T15:08:32Z",
+      "published": "2026-12-31T10:23:26Z",
       "sentiment": "neutral",
       "impact": "low"
     },
     {
-      "title": "OPEC+ delays contentious oil production decision as Iran and Ukraine wars cloud outlook",
-      "summary": "OPEC+ delays contentious oil production decision as Iran and Ukraine wars cloud outlook IOL",
-      "source": "IOL",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNSGFDb3RWWjBsczZqNnR5cmo4cVZqS1JTcHV0N3oyUFhnVmhLVjNoM082bVdlc29aMVpJMUQ3dTFMc25sZ3AtMGlpTGh6VERTYlVBNjZqcHJ6ZC1MOFdCWFZNdW1CdjRmN01UQTY5cU1tQ2pTMnhrbFZlejlJUFVyeUc0NENveV9nMklzN1c4Q2x5VjVRZ1RfRHRVRlp1Y01pa0p4ZGN1dDg1SDE2SWx0T01kZGVvcnpUWUgyekJxODUwaWRjSy0xZjBwM1VyQQ?oc=5",
-      "published": "2026-12-31T08:00:00Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
-      "title": "TEHRAN WINS PEACE PUSH? U.S.-Iran Deal Ends Months Of Conflict",
-      "summary": "TEHRAN WINS PEACE PUSH? U.S.-Iran Deal Ends Months Of Conflict UG Diplomat",
-      "source": "UG Diplomat",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTF9XUUstdkVVQjh0Qk0xa1N2ZnRDdERRZjNXdkMxQ0pmOHJpbDB5bzZGLXczclU3UEFyNlhHWTBwVzJDbU51Mmc4cGFVTmhzYVYtZUNoa1ZJRkkzV2xyQkVpeUtESENuVm9SMnFOMjVfRE52ZHVzWGZBSnZwVWt4WDBZYWxnWVNxcGo2MV9JTnJkQjFoWjRNMWVn?oc=5",
-      "published": "2026-12-31T17:19:14Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "Iran Warns Of Renewed War As Trump Weighs Fresh Strikes Oil Prices Surge 6%",
-      "summary": "Iran Warns Of Renewed War As Trump Weighs Fresh Strikes Oil Prices Surge 6% ABP Live English",
-      "source": "ABP Live English",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmRIdDNZNDlDUTVuWDUyV2ZYMVZyYkpMdjFWYnNhRFAwaV9DT2sySEtiSHB1cU9jQW5JWVlha1JpTWZrd0toRWVNYWtjQURQVFRtbGdUakxWNzlJQVZTWkFrRFYybHFuWmJNeHk4SXdkTWNqSG5CYktkaUNCR1NOM20tQm1TXzhuWXJRNXFrTHc3V2h0Uk9NNXRrNndJVkF1QlRhOThlcndlYTU0YjhfZ0d3a3Q4SnNTbEHSAb8BQVVfeXFMTnBqaGRMZlhpMnJpSm1BeG9CdHhtdDdPZkpXR3Y2MXVFc2xWSlYxWUh1WkZZUXZNS09LMENVZVREcnhoSEtVV2dVb3hRNF9ucTZPTVZ5T3dDLXlDVU9PX0tBZnFLYjl3cG9Vd3diVkxZdlJOUk1GLTBYXzVfV1UtMHZUVVozaEY5aU5EUjdPd3JjZkltMGczbGZYbzZZNFdUN21nTmRPY2hBeTRld3N2UDh0RGg4OW9raEdrYmc1c3c?oc=5",
-      "published": "2026-12-31T15:43:02Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
-      "summary": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran Egypt Independent",
-      "source": "Egypt Independent",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUkFxdlpUdll6MWw2dUFzWG5fUmdlZkFjUGJJczc0emtocVp4Z244NVdiejlEOHBzM0tEZllXbzE5cW9sTE5QQzdVMzd3bTkzYzlXNVl2Nm1qX3htSTYyZXBaZUlXTUpQTmZLcWhIT0h0dWlCX2N2TVRCcVhnNXRLRERlSlRkVVFodEpMNW4zU2JqbVk2Z2ZBWDY4eVpxWkJudTBSWlB1eDY2U1BGUl9IUWdXQW9zQTJ2QXVfRE5OTV96SFQ4d2c?oc=5",
-      "published": "2027-01-01T10:36:58Z",
-      "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "Iran warns of readiness for war as Trump weighs fresh military action",
-      "summary": "Iran warns of readiness for war as Trump weighs fresh military action Madhyamam",
-      "source": "Madhyamam",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSEE3Uk5DQzJEbV9UVWRiWmFUazlpRkVVX3NEM2FJNHZQY0hrckg3cHBpSGdFb2w4Zm5TSElVOXdjRHc0RzlkdHpYMUV2dzEtTy0xdklOa21WNjgwdXdlWGZmd08wMS1ka3VPQVVNbnM0bGp2ZGs5ei1KUm5vWkxKUkkwWXpDUzNuN2w5S1JMNWY1dDNLb3I0VHdHTy15OGIxMlhLc3ZGdW5kbVpiWEVqOHp0ZERIUGJq0gG-AUFVX3lxTE1wR1dMNHVDWWRlOVV2LXlmNnVKX0Q0bWJCSlo2V09SeGVRVURrTy1BeTV4Z1B4MFR3czBQQUNIa1pJaEwzZm1ZNzhBaWl6ZklKLUhWRTNiZE1OcGt5SDF4UWVkelJNcThFemRTaWY1OW1QUHFaSGpXanlIN0pxeURUOVFhN3N4eW9LbEZFbnUzZjJSSWdiMlczNHNpTDByd28yY2F5UzZvaWhyQmpMaUdJSXY0Z0thdjBQNF9GS0E?oc=5",
-      "published": "2027-01-01T11:20:17Z",
+      "title": "Iran warns it is ready for return to war as Trump said to mull resuming strikes",
+      "summary": "Iran warns it is ready for return to war as Trump said to mull resuming strikes The Straits Times",
+      "source": "The Straits Times",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQUExNT29LcGhPR296dWNQMFdtdGUzZlNiNHhVQ211N0swXzRBMUc5dlJWYUJJeEFTamVuZ0syXzJMeU5ERkZRNWZsa1JtZFpsV2lQd3VZaDhmZ19xaHRyOXpuS2x5dU1MOXFhVnQxX3dDMDRPWmRIZTlta0JZUnU5Rno2YVpYZ284TTY0YkN0YnRvVDdpSk1VWTFfNWJEbHFmX2hxZw?oc=5",
+      "published": "2026-12-31T08:53:00Z",
       "sentiment": "neutral",
       "impact": "low"
     },
@@ -265,11 +238,38 @@
       "impact": "low"
     },
     {
-      "title": "Iran Eyes Higher Military Spending as War Strains Public Finances",
-      "summary": "Iran Eyes Higher Military Spending as War Strains Public Finances The Defense Post",
-      "source": "The Defense Post",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9QWkZHdkh5OG9EZUtxNzdfR1ItY0JmelRmZXBlaXNoaE5qYVVmcFIzcjNiSlR1MzRuR0FrVFZpU25nS3lrYW9Ld0s2SDhBUDFFeEdzOTl0SXUwR0c2bVo4OHIxZnpNdVkwcWtjY3dkOGR6ZEd4VnUwUm1aaVVxQQ?oc=5",
-      "published": "2026-12-30T09:57:05Z",
+      "title": "Zelenskyy Warns Against Normalising Deals With Russia After Trump\u2019s Diesel Accord",
+      "summary": "Zelenskyy Warns Against Normalising Deals With Russia After Trump\u2019s Diesel Accord EnergyNow.com",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajlxOGhDRTRmYnBFZmlzWmJrTS1pdTdhNlVacjdMVlNoc3ctNUs5U0g2NWZQTHdPOF9DWnFHZVE1dnFqWW00eEstQlBac0tkbGZaS0J2RUExX2lEMHBGdmlrc1M5S1VWcGdxUUcwa1NNMWhpdWt0Y1NaalI4LWFOMHlfNXZLZDdhdkFFTXdyQTJORzNRT3M5U25YYVRNdXlBNzk2QU5LdGJYMHI2b041OA?oc=5",
+      "published": "2026-12-31T17:59:43Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant",
+      "summary": "Oil Touches Two-Week High After Drone Attack on UAE Nuclear Power Plant EnergyNow.com",
+      "source": "EnergyNow.com",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOOFR4cExqSkJkMUFiVmlJTTFvN3lQeUZKT1ZYRWlGTldSQ19Zc3pjU2pSeXZUZGQwb3JfaFZyWXFteU03aTRtaUY5aVhkLXBiTXdLMU9EaWpZU1Z4ekRLck1QTVRvdE95Ml9ramNEVTlWUW9MVEFtR3BTakRCRzlEd2tRNXJ1LVJtSnBHT05oSUdWeVpuYm1aSFJrc2JTZTJaSUUtcQ?oc=5",
+      "published": "2026-12-31T18:10:59Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran",
+      "summary": "Deadly attacks, deadlocked talks, a defiant regime: Why Trump is considering new strikes on Iran Egypt Independent",
+      "source": "Egypt Independent",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQUkFxdlpUdll6MWw2dUFzWG5fUmdlZkFjUGJJczc0emtocVp4Z244NVdiejlEOHBzM0tEZllXbzE5cW9sTE5QQzdVMzd3bTkzYzlXNVl2Nm1qX3htSTYyZXBaZUlXTUpQTmZLcWhIT0h0dWlCX2N2TVRCcVhnNXRLRERlSlRkVVFodEpMNW4zU2JqbVk2Z2ZBWDY4eVpxWkJudTBSWlB1eDY2U1BGUl9IUWdXQW9zQTJ2QXVfRE5OTV96SFQ4d2c?oc=5",
+      "published": "2027-01-01T10:36:58Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "TEHRAN WINS PEACE PUSH? U.S.-Iran Deal Ends Months Of Conflict",
+      "summary": "TEHRAN WINS PEACE PUSH? U.S.-Iran Deal Ends Months Of Conflict UG Diplomat",
+      "source": "UG Diplomat",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTF9XUUstdkVVQjh0Qk0xa1N2ZnRDdERRZjNXdkMxQ0pmOHJpbDB5bzZGLXczclU3UEFyNlhHWTBwVzJDbU51Mmc4cGFVTmhzYVYtZUNoa1ZJRkkzV2xyQkVpeUtESENuVm9SMnFOMjVfRE52ZHVzWGZBSnZwVWt4WDBZYWxnWVNxcGo2MV9JTnJkQjFoWjRNMWVn?oc=5",
+      "published": "2026-12-31T17:19:14Z",
       "sentiment": "bullish",
       "impact": "low"
     },
@@ -283,11 +283,65 @@
       "impact": "low"
     },
     {
+      "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
+      "summary": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes CBC",
+      "source": "CBC",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
+      "published": "2026-12-31T23:41:04Z",
+      "sentiment": "neutral",
+      "impact": "low"
+    },
+    {
+      "title": "What is behind the renewed US-Israeli military strikes against Iran?",
+      "summary": "What is behind the renewed US-Israeli military strikes against Iran? Latest news from Azerbaijan",
+      "source": "Latest news from Azerbaijan",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOV0d3UUxQa1dnaWlieGpqeDJCLW5VRjQzdjQxdXZkMHBreDd4aDB0Q2lWRE02N1UteFd1M2IzU3JfOXo2bXhKS0pvZF82S0xiQXZDSzJmVVA2YTBMa2R2a2VEakpHRzBRYjRLZGY5azN3cmZ5dGNKSGp5MzlSOENJa0U5TVFUYVJaN0NOUEZmeUQ0Zw?oc=5",
+      "published": "2027-01-02T00:00:37Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
+      "title": "IRGC says two tankers catch fire after blasts near Strait of Hormuz",
+      "summary": "IRGC says two tankers catch fire after blasts near Strait of Hormuz Iran International",
+      "source": "Iran International",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBWbGd6OExzcWZsbHY0S2ZvYlB0RGhqdWw0V0VxTTZzZm0zQ2xGbHpaZGlVU29QN1NRYldLeVZXY1ZlMjNiMXlhaTJDQ09ma0dtR0E?oc=5",
+      "published": "2026-12-30T05:08:09Z",
+      "sentiment": "bearish",
+      "impact": "low"
+    },
+    {
+      "title": "TEMPORARY DEAL - US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies",
+      "summary": "US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies EnergyNow",
+      "source": "EnergyNow",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEwteXNCcjlLa1dveThnYmJJMnFFdWNySXl3T19HZThyeUw1Rk52ay1Vak55WFhYNmp4Mk4tbVBjMDBDdUVEVFR0dzFmTmc4MjFKY0NjQXo1eFBicmptSF8tR1NLRUlYQTVjTFZ3UjJSUTdxNExiYUdLNy1tX2pHQS1aS19UUTdVdXF3c3RiU0JmdU9nR1NNb0FycmlxYlZsU2Jhck5WeklVWmRQQjlnT2o0ZmJDQlVv?oc=5",
+      "published": "2027-01-01T13:04:04Z",
+      "sentiment": "bullish",
+      "impact": "med"
+    },
+    {
       "title": "No New Year Resolution for the US\u2013Iran Conflict",
       "summary": "No New Year Resolution for the US\u2013Iran Conflict ORF Middle East",
       "source": "ORF Middle East",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaFVFRlJZOVdLYTVEQXlfQWktU2ZsOGo1MGUwYUowS1puSEt2dC1ad0hkd3ctTFl3VkpiX2Zkc1FKRFlRQTFEVFZtNVJJbWRDNXdLZFBDZkRfaGtmRjcyTTdDR3B6RkpMMmtPMC1uQ2Nac250eERSSDdzUE96cmJzbGlka050dw?oc=5",
       "published": "2027-01-01T02:32:42Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "Iran Warns Of Renewed War As Trump Weighs Fresh Strikes Oil Prices Surge 6%",
+      "summary": "Iran Warns Of Renewed War As Trump Weighs Fresh Strikes Oil Prices Surge 6% ABP Live English",
+      "source": "ABP Live English",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMmRIdDNZNDlDUTVuWDUyV2ZYMVZyYkpMdjFWYnNhRFAwaV9DT2sySEtiSHB1cU9jQW5JWVlha1JpTWZrd0toRWVNYWtjQURQVFRtbGdUakxWNzlJQVZTWkFrRFYybHFuWmJNeHk4SXdkTWNqSG5CYktkaUNCR1NOM20tQm1TXzhuWXJRNXFrTHc3V2h0Uk9NNXRrNndJVkF1QlRhOThlcndlYTU0YjhfZ0d3a3Q4SnNTbEHSAb8BQVVfeXFMTnBqaGRMZlhpMnJpSm1BeG9CdHhtdDdPZkpXR3Y2MXVFc2xWSlYxWUh1WkZZUXZNS09LMENVZVREcnhoSEtVV2dVb3hRNF9ucTZPTVZ5T3dDLXlDVU9PX0tBZnFLYjl3cG9Vd3diVkxZdlJOUk1GLTBYXzVfV1UtMHZUVVozaEY5aU5EUjdPd3JjZkltMGczbGZYbzZZNFdUN21nTmRPY2hBeTRld3N2UDh0RGg4OW9raEdrYmc1c3c?oc=5",
+      "published": "2026-12-31T15:43:02Z",
+      "sentiment": "bullish",
+      "impact": "low"
+    },
+    {
+      "title": "Oil Prices Jump Over 3% as Trump Considers Resuming Military Strikes on Iran",
+      "summary": "Oil Prices Jump Over 3% as Trump Considers Resuming Military Strikes on Iran TradingKey",
+      "source": "TradingKey",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQMXpTWGhqTTNMWXdjNk9OY01NTzgzNUV6VDlmR0xDYWVXbTNXbEx4XzNKNC1EOXN3QVdVb2dmbEktdzg4ak0xc1RyUHJsamZ0dHhBQnlRdXlYMjBsOVJBYktDZEsyTGYwV09JdjB2d3BKb2VQVWN6cGZyVERyVzBtLW5vV0NRS1NaRjFIRURfem9QazFHdjV2aVlVeDFMaElVdTZsenQ3UC11YzhtNzRRdUFMaWFvTkxzSmJpR0hBMkVrbVNy?oc=5",
+      "published": "2026-12-31T02:01:52Z",
       "sentiment": "bullish",
       "impact": "low"
     },
@@ -301,66 +355,12 @@
       "impact": "low"
     },
     {
-      "title": "Zelenskyy Warns Against Normalising Deals With Russia After Trump\u2019s Diesel Accord",
-      "summary": "Zelenskyy Warns Against Normalising Deals With Russia After Trump\u2019s Diesel Accord EnergyNow.com",
-      "source": "EnergyNow.com",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOajlxOGhDRTRmYnBFZmlzWmJrTS1pdTdhNlVacjdMVlNoc3ctNUs5U0g2NWZQTHdPOF9DWnFHZVE1dnFqWW00eEstQlBac0tkbGZaS0J2RUExX2lEMHBGdmlrc1M5S1VWcGdxUUcwa1NNMWhpdWt0Y1NaalI4LWFOMHlfNXZLZDdhdkFFTXdyQTJORzNRT3M5U25YYVRNdXlBNzk2QU5LdGJYMHI2b041OA?oc=5",
-      "published": "2026-12-31T17:59:43Z",
-      "sentiment": "bullish",
-      "impact": "med"
-    },
-    {
-      "title": "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread",
-      "summary": "US-Iran war: What UAE residents need to know today (Dec. 30, 2026) as tanker attacks spread Gulf News",
-      "source": "Gulf News",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOZ2JrcW10XzlKQ2gzaDBBZHF1TVdjdDczMGFudElwRzRGQWsyZjJ6cW1wS1daOHdONUw1TUt3Qm1zUXM2MGROT0hnVGRTMXZ3TmFqemMwVjMtRjZLX3dZaHNyVTB4QXM4S3lEWFFpcnllUUNNaUc5SGNYamxqVHYyTmxhZXRYbVZxMWFwSk9Ga1FnS2QtZ0FQdXFkczY5bEhIUUtHVzFBVDVRWUF2WW55djFraHFDeVdfYndzcGdOdDZOMXFrY2ctelpR0gHcAUFVX3lxTE92Y042eXVfSzkyZW82N0lCcjVqcEt0Q3RwMXZHX3gtOU1Dd29xX09Hak5iYmVxQVBDTlNtN3BISm1VNnZqbTBXbU9sR1JxblNHcFpWVFowR2JEbGNsNE5rUkNyMXUtUHBKcjQxU0JGX2JzckhlelNlNFZSSE9sNXhabmxmRHdCTmxZVmVPelpYMzdJMG9aRWdCRDlhMm5uVTJELUEtdmttSERMblUtRW4xdF9IYVBvN1ZGSUhWUDZTdEg3X1E4VFNNTDUwUzU3QURqUXBzSWRXSEZ4TEE?oc=5",
-      "published": "2026-12-30T06:40:44Z",
-      "sentiment": "neutral",
-      "impact": "med"
-    },
-    {
-      "title": "TEMPORARY DEAL - US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies",
-      "summary": "US Eases Russia Oil Sanctions to Tame Price Surge, Riling European Allies EnergyNow",
-      "source": "EnergyNow",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZEwteXNCcjlLa1dveThnYmJJMnFFdWNySXl3T19HZThyeUw1Rk52ay1Vak55WFhYNmp4Mk4tbVBjMDBDdUVEVFR0dzFmTmc4MjFKY0NjQXo1eFBicmptSF8tR1NLRUlYQTVjTFZ3UjJSUTdxNExiYUdLNy1tX2pHQS1aS19UUTdVdXF3c3RiU0JmdU9nR1NNb0FycmlxYlZsU2Jhck5WeklVWmRQQjlnT2o0ZmJDQlVv?oc=5",
-      "published": "2027-01-01T13:04:04Z",
-      "sentiment": "bullish",
-      "impact": "med"
-    },
-    {
-      "title": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg",
-      "summary": "Ukraine targets Russia with more than 1,000 drones, striking oil terminal in St. Petersburg ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd2JBZHpJRmxSRjRlVUdPQ2t2M3pnd0tOREZENS14dm5PcmF6cVM4dTVELUthZ3NDeGpmLVdGbktVRWJrM3FSc3JUYkNqS3BId2w2WnlvVmxEa1BFbXBwNHZfSWczaDl2X2hwRXVzOVpBNmhBZTA0emRkWUl0ODBBOUJ5YldURk52T0lrVUZBN3Jjc25qN0tJSEdxRVBBSnhEblp0TTNZZ1VUOURERkHSAbMBQVVfeXFMUHFoVzBiVmVUUDl0QkJxczhQUXRSblU2R1JobUI1bHE0UGFLQkpIdlJlWXpFTHV0YUN6akUyNllaVmNYQTctS2FObGU1dy1zV3hXUUlpNkw3MVhlaU5aREp3QjBLTXBDNzE4Y1dqZ21WR3JwU0JrOXZZRlN4MWR6aDY4Q2dtSlVxVGpLODNMZVF0S01EZm84djNsMlQ1b1AzV0ZWU1JtM09sU1ZLbjdqZEV4UFk?oc=5",
-      "published": "2026-12-31T08:08:46Z",
-      "sentiment": "neutral",
-      "impact": "low"
-    },
-    {
       "title": "Iran War Standoff Raises Risk of Prolonged Conflict in 2027",
       "summary": "Iran War Standoff Raises Risk of Prolonged Conflict in 2027 cwibc.co.id",
       "source": "cwibc.co.id",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE43TnRTZWg3bEJZZ3F0eUZ1SnNTM0FCTU9HTnlsWWNaZG55cG5YMkZEOHBIby0xOFFoQ2o0YldlUEpXRDN0S1VNT0xuX2pkT3ZGbktxblRUSWpIYmh2bzFnUHhGVjhkdw?oc=5",
       "published": "2027-01-01T20:13:00Z",
       "sentiment": "bullish",
-      "impact": "low"
-    },
-    {
-      "title": "Oil Prices Dip Despite Gulf Tanker Attacks and Hormuz Tensions",
-      "summary": "Oil Prices Dip Despite Gulf Tanker Attacks and Hormuz Tensions Global Banking & Finance Review",
-      "source": "Global Banking & Finance Review",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVWRnNm43YzJlZWo1ZTR5dlJXSl9aeW91OGROWVNlaWRwOVFqRUdtRC1wY3dhWDFnZG1sV2xZNk5IaU82c0ZrSzdXLTU5QW91MmR2cTlDWEZOMHE2OU1yd1VBckp2ZUxmQVhwWnBMMXViYkhVRnhoV3BPYjRZSEpORHA2Q09SalBzbG5kY2pJS2dYRDg?oc=5",
-      "published": "2026-12-29T23:25:46Z",
-      "sentiment": "bullish",
-      "impact": "med"
-    },
-    {
-      "title": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes",
-      "summary": "'Do not threaten us': Iran warns it's ready for return to war as Trump said to mull resuming strikes CBC",
-      "source": "CBC",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1nX21hLWVWT0o5VTNiYUsxa19DT2ZkX2VJMDBsSThrcmYtRk1GbmN2VThzNEN5YXh5VU5lTUhJLTE3RURGZzYzQkI1NUJvamZlVzZpQnBtblZ2TGphU2Z3S3h5ampwMGkwT1Z0TzZ2cw?oc=5",
-      "published": "2026-12-31T23:41:04Z",
-      "sentiment": "neutral",
       "impact": "low"
     }
   ]
